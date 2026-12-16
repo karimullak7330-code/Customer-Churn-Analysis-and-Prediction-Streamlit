@@ -1,0 +1,1201 @@
+customerID,gender,SeniorCitizen,tenure,MonthlyCharges,Contract,InternetService,PaymentMethod,TechSupport,Churn
+DEMO00000,Female,1,6,67.75,One year,Fiber optic,Bank transfer,No,Yes
+DEMO00001,Female,0,56,96.14,One year,Fiber optic,Electronic check,Yes,Yes
+DEMO00002,Female,1,47,110.33,Month-to-month,DSL,Electronic check,Yes,Yes
+DEMO00003,Female,1,32,92.07,One year,Fiber optic,Credit card,No,Yes
+DEMO00004,Male,1,31,116.32,One year,DSL,Credit card,No,Yes
+DEMO00005,Female,0,62,98.2,One year,Fiber optic,Electronic check,No,No
+DEMO00006,Male,1,6,106.68,Month-to-month,Fiber optic,Electronic check,No,Yes
+DEMO00007,Male,0,50,31.41,Month-to-month,DSL,Bank transfer,No,No
+DEMO00008,Male,0,14,93.24,Month-to-month,DSL,Electronic check,No,No
+DEMO00009,Male,0,6,64.01,Month-to-month,Fiber optic,Bank transfer,No,No
+DEMO00010,Male,1,38,75.31,Month-to-month,DSL,Credit card,No,No
+DEMO00011,Female,1,71,85.41,Month-to-month,No,Credit card,No,Yes
+DEMO00012,Male,1,53,116.98,One year,Fiber optic,Electronic check,No,Yes
+DEMO00013,Male,1,55,118.46,Month-to-month,Fiber optic,Electronic check,No,Yes
+DEMO00014,Female,1,52,48.82,Two year,DSL,Bank transfer,No,Yes
+DEMO00015,Female,0,57,93.38,Month-to-month,Fiber optic,Electronic check,Yes,Yes
+DEMO00016,Male,0,37,95.0,One year,No,Bank transfer,Yes,Yes
+DEMO00017,Female,1,9,54.65,Month-to-month,DSL,Mailed check,No,No
+DEMO00018,Female,1,61,32.39,Month-to-month,DSL,Bank transfer,No,No
+DEMO00019,Male,0,32,24.09,One year,DSL,Electronic check,No,No
+DEMO00020,Male,1,36,97.73,Two year,Fiber optic,Credit card,No,No
+DEMO00021,Male,0,27,68.97,Month-to-month,Fiber optic,Bank transfer,Yes,No
+DEMO00022,Male,1,13,118.55,Month-to-month,Fiber optic,Electronic check,No,Yes
+DEMO00023,Male,1,67,66.5,One year,Fiber optic,Mailed check,No,No
+DEMO00024,Male,1,57,117.79,One year,DSL,Electronic check,No,No
+DEMO00025,Male,1,47,61.16,Month-to-month,DSL,Mailed check,No,No
+DEMO00026,Male,1,29,99.37,Month-to-month,DSL,Mailed check,Yes,Yes
+DEMO00027,Male,0,60,28.48,Month-to-month,No,Electronic check,No,Yes
+DEMO00028,Male,1,39,75.55,Two year,Fiber optic,Bank transfer,No,No
+DEMO00029,Male,1,32,100.21,Month-to-month,Fiber optic,Bank transfer,No,Yes
+DEMO00030,Male,1,32,112.47,Month-to-month,Fiber optic,Electronic check,No,Yes
+DEMO00031,Female,0,16,102.26,Two year,DSL,Electronic check,Yes,No
+DEMO00032,Male,0,6,23.7,Month-to-month,DSL,Electronic check,No,Yes
+DEMO00033,Male,1,40,57.27,Month-to-month,DSL,Bank transfer,No,Yes
+DEMO00034,Male,0,64,24.87,Month-to-month,No,Mailed check,Yes,No
+DEMO00035,Male,1,4,30.93,Month-to-month,Fiber optic,Electronic check,No,No
+DEMO00036,Male,0,62,87.53,Month-to-month,Fiber optic,Electronic check,Yes,No
+DEMO00037,Female,1,60,91.33,Month-to-month,DSL,Credit card,Yes,Yes
+DEMO00038,Female,1,20,97.37,One year,DSL,Mailed check,Yes,Yes
+DEMO00039,Female,0,46,106.55,One year,Fiber optic,Bank transfer,Yes,No
+DEMO00040,Female,1,12,93.94,Month-to-month,Fiber optic,Mailed check,No,Yes
+DEMO00041,Female,1,55,100.09,One year,No,Electronic check,No,Yes
+DEMO00042,Female,1,51,24.9,Month-to-month,Fiber optic,Mailed check,Yes,No
+DEMO00043,Female,1,25,43.45,Two year,Fiber optic,Electronic check,No,No
+DEMO00044,Female,1,4,82.19,Month-to-month,Fiber optic,Bank transfer,No,Yes
+DEMO00045,Male,0,70,105.81,One year,No,Mailed check,Yes,No
+DEMO00046,Male,0,32,20.45,Month-to-month,Fiber optic,Mailed check,Yes,Yes
+DEMO00047,Female,0,65,71.46,One year,Fiber optic,Electronic check,No,Yes
+DEMO00048,Male,1,49,87.73,Month-to-month,No,Credit card,Yes,Yes
+DEMO00049,Male,1,56,22.96,One year,DSL,Electronic check,No,No
+DEMO00050,Male,1,55,60.14,Month-to-month,No,Bank transfer,Yes,Yes
+DEMO00051,Female,0,14,109.56,Two year,DSL,Credit card,No,No
+DEMO00052,Male,1,26,87.16,Month-to-month,Fiber optic,Bank transfer,No,No
+DEMO00053,Female,1,34,43.77,One year,Fiber optic,Bank transfer,Yes,Yes
+DEMO00054,Female,0,36,105.28,Two year,Fiber optic,Credit card,Yes,Yes
+DEMO00055,Female,0,3,54.8,Two year,Fiber optic,Electronic check,No,Yes
+DEMO00056,Male,0,39,105.33,Month-to-month,Fiber optic,Credit card,No,Yes
+DEMO00057,Female,1,11,49.89,Month-to-month,DSL,Bank transfer,No,Yes
+DEMO00058,Male,1,54,79.03,Month-to-month,DSL,Mailed check,Yes,No
+DEMO00059,Male,0,49,59.69,Month-to-month,DSL,Mailed check,Yes,No
+DEMO00060,Male,0,67,47.48,One year,Fiber optic,Bank transfer,No,No
+DEMO00061,Female,1,54,108.66,Two year,Fiber optic,Credit card,No,No
+DEMO00062,Female,0,26,38.76,Two year,DSL,Bank transfer,Yes,No
+DEMO00063,Female,1,70,28.48,Month-to-month,No,Electronic check,No,Yes
+DEMO00064,Male,0,29,54.19,One year,Fiber optic,Mailed check,No,Yes
+DEMO00065,Female,0,23,91.76,Two year,Fiber optic,Bank transfer,Yes,No
+DEMO00066,Male,0,66,100.74,Two year,Fiber optic,Mailed check,Yes,No
+DEMO00067,Female,1,27,119.87,Month-to-month,DSL,Credit card,Yes,Yes
+DEMO00068,Male,0,5,49.64,Month-to-month,Fiber optic,Bank transfer,No,Yes
+DEMO00069,Male,1,34,60.79,Two year,Fiber optic,Electronic check,No,Yes
+DEMO00070,Male,0,58,33.68,Month-to-month,DSL,Bank transfer,No,No
+DEMO00071,Male,0,13,77.49,Month-to-month,No,Electronic check,Yes,Yes
+DEMO00072,Male,0,33,119.76,Two year,Fiber optic,Mailed check,No,Yes
+DEMO00073,Female,0,9,90.09,Two year,Fiber optic,Mailed check,No,Yes
+DEMO00074,Male,0,50,79.52,Two year,No,Credit card,No,No
+DEMO00075,Male,1,34,59.24,One year,No,Credit card,No,No
+DEMO00076,Male,0,24,111.53,Month-to-month,DSL,Mailed check,Yes,No
+DEMO00077,Female,1,16,69.69,Month-to-month,Fiber optic,Bank transfer,No,Yes
+DEMO00078,Female,0,41,33.44,Month-to-month,Fiber optic,Bank transfer,No,Yes
+DEMO00079,Male,0,48,56.54,One year,DSL,Bank transfer,No,No
+DEMO00080,Male,1,68,26.72,Month-to-month,DSL,Bank transfer,Yes,Yes
+DEMO00081,Male,1,31,40.2,One year,DSL,Credit card,No,Yes
+DEMO00082,Female,0,11,21.77,Month-to-month,Fiber optic,Credit card,No,Yes
+DEMO00083,Female,0,60,65.33,One year,Fiber optic,Credit card,Yes,Yes
+DEMO00084,Female,1,45,83.45,Month-to-month,Fiber optic,Electronic check,No,Yes
+DEMO00085,Male,0,51,54.33,Month-to-month,DSL,Mailed check,No,No
+DEMO00086,Male,0,7,62.04,Month-to-month,DSL,Mailed check,Yes,Yes
+DEMO00087,Male,1,22,115.92,Month-to-month,Fiber optic,Bank transfer,No,Yes
+DEMO00088,Female,1,56,95.2,Two year,Fiber optic,Bank transfer,No,No
+DEMO00089,Female,0,60,74.09,Month-to-month,No,Bank transfer,No,No
+DEMO00090,Male,0,31,48.45,Month-to-month,No,Mailed check,Yes,Yes
+DEMO00091,Male,0,58,109.7,One year,No,Mailed check,Yes,Yes
+DEMO00092,Female,0,61,43.51,One year,No,Mailed check,No,No
+DEMO00093,Male,1,28,52.53,Month-to-month,No,Credit card,Yes,No
+DEMO00094,Female,1,65,110.91,Month-to-month,Fiber optic,Mailed check,No,No
+DEMO00095,Female,0,21,72.95,Month-to-month,DSL,Electronic check,No,Yes
+DEMO00096,Male,0,17,94.23,One year,DSL,Credit card,Yes,Yes
+DEMO00097,Male,0,49,79.07,Month-to-month,Fiber optic,Electronic check,No,Yes
+DEMO00098,Male,0,46,85.34,Month-to-month,DSL,Bank transfer,No,Yes
+DEMO00099,Male,1,10,49.94,Month-to-month,DSL,Credit card,No,Yes
+DEMO00100,Male,0,60,44.14,One year,No,Mailed check,No,No
+DEMO00101,Male,1,14,52.25,Month-to-month,DSL,Mailed check,Yes,Yes
+DEMO00102,Male,1,58,35.54,Two year,No,Mailed check,Yes,No
+DEMO00103,Male,1,0,107.43,Month-to-month,Fiber optic,Electronic check,No,Yes
+DEMO00104,Female,0,58,48.32,One year,Fiber optic,Electronic check,No,No
+DEMO00105,Male,1,57,76.15,Month-to-month,Fiber optic,Electronic check,No,No
+DEMO00106,Female,1,56,99.2,Month-to-month,DSL,Mailed check,No,No
+DEMO00107,Male,0,48,98.38,Month-to-month,Fiber optic,Bank transfer,Yes,Yes
+DEMO00108,Male,0,34,63.84,Two year,DSL,Electronic check,No,No
+DEMO00109,Male,0,51,67.63,Two year,No,Credit card,Yes,No
+DEMO00110,Male,1,20,119.47,Month-to-month,DSL,Bank transfer,Yes,Yes
+DEMO00111,Female,1,56,87.46,Month-to-month,DSL,Electronic check,No,Yes
+DEMO00112,Female,0,40,101.46,Two year,Fiber optic,Credit card,No,No
+DEMO00113,Female,0,33,110.26,Month-to-month,Fiber optic,Electronic check,No,No
+DEMO00114,Female,0,36,98.76,Month-to-month,Fiber optic,Bank transfer,Yes,Yes
+DEMO00115,Male,0,41,38.52,Month-to-month,Fiber optic,Mailed check,No,No
+DEMO00116,Male,1,2,76.22,One year,DSL,Bank transfer,No,Yes
+DEMO00117,Male,1,10,30.19,One year,Fiber optic,Credit card,No,Yes
+DEMO00118,Female,0,17,85.29,One year,DSL,Credit card,No,No
+DEMO00119,Female,1,8,115.53,Two year,DSL,Mailed check,No,Yes
+DEMO00120,Male,1,32,71.27,Month-to-month,DSL,Bank transfer,No,Yes
+DEMO00121,Male,1,48,63.3,Month-to-month,DSL,Credit card,Yes,Yes
+DEMO00122,Female,1,47,23.58,Month-to-month,DSL,Bank transfer,Yes,No
+DEMO00123,Male,0,34,115.98,Month-to-month,Fiber optic,Credit card,No,Yes
+DEMO00124,Male,1,62,30.3,Month-to-month,DSL,Mailed check,No,Yes
+DEMO00125,Male,0,41,24.11,Month-to-month,DSL,Mailed check,Yes,Yes
+DEMO00126,Female,1,5,44.61,Month-to-month,Fiber optic,Bank transfer,Yes,Yes
+DEMO00127,Female,0,55,26.55,One year,DSL,Credit card,No,Yes
+DEMO00128,Male,0,41,65.51,Month-to-month,Fiber optic,Credit card,No,Yes
+DEMO00129,Male,1,46,71.61,Month-to-month,No,Bank transfer,Yes,Yes
+DEMO00130,Female,1,41,51.26,One year,Fiber optic,Bank transfer,No,Yes
+DEMO00131,Female,0,40,25.1,One year,No,Bank transfer,No,No
+DEMO00132,Male,0,6,31.16,One year,DSL,Mailed check,No,No
+DEMO00133,Female,0,40,58.45,Two year,DSL,Mailed check,Yes,No
+DEMO00134,Female,1,58,26.05,One year,Fiber optic,Mailed check,No,Yes
+DEMO00135,Male,0,22,89.82,Month-to-month,Fiber optic,Credit card,Yes,Yes
+DEMO00136,Female,1,44,40.7,Month-to-month,Fiber optic,Bank transfer,No,No
+DEMO00137,Male,1,2,50.21,One year,DSL,Credit card,No,Yes
+DEMO00138,Male,1,25,59.41,Month-to-month,Fiber optic,Electronic check,No,Yes
+DEMO00139,Female,1,31,61.66,Month-to-month,Fiber optic,Credit card,Yes,Yes
+DEMO00140,Female,1,71,20.17,Month-to-month,DSL,Bank transfer,No,Yes
+DEMO00141,Male,0,15,31.21,Month-to-month,DSL,Credit card,Yes,Yes
+DEMO00142,Male,1,20,106.28,Month-to-month,No,Mailed check,No,Yes
+DEMO00143,Male,0,29,20.12,Month-to-month,DSL,Mailed check,No,No
+DEMO00144,Female,1,72,70.82,Two year,Fiber optic,Electronic check,No,No
+DEMO00145,Female,0,62,68.95,Two year,Fiber optic,Credit card,No,No
+DEMO00146,Male,1,2,53.31,Month-to-month,Fiber optic,Bank transfer,No,Yes
+DEMO00147,Female,0,17,63.13,Two year,Fiber optic,Credit card,No,No
+DEMO00148,Male,0,59,98.06,Month-to-month,No,Electronic check,No,No
+DEMO00149,Male,1,4,104.12,Two year,DSL,Electronic check,No,No
+DEMO00150,Female,1,62,46.03,Two year,DSL,Credit card,Yes,No
+DEMO00151,Male,0,20,52.25,Month-to-month,Fiber optic,Electronic check,No,No
+DEMO00152,Female,0,66,44.25,One year,Fiber optic,Bank transfer,Yes,No
+DEMO00153,Female,1,21,67.99,Two year,DSL,Mailed check,No,No
+DEMO00154,Female,0,31,88.33,Two year,DSL,Credit card,Yes,No
+DEMO00155,Male,1,48,42.83,Two year,DSL,Credit card,Yes,Yes
+DEMO00156,Male,0,9,53.07,One year,DSL,Credit card,No,Yes
+DEMO00157,Male,1,40,113.04,Month-to-month,DSL,Mailed check,Yes,Yes
+DEMO00158,Female,1,36,24.86,Two year,No,Bank transfer,No,Yes
+DEMO00159,Male,1,57,66.08,One year,DSL,Bank transfer,No,No
+DEMO00160,Female,0,72,91.16,One year,No,Credit card,Yes,No
+DEMO00161,Male,0,48,35.05,Month-to-month,No,Electronic check,Yes,No
+DEMO00162,Female,0,29,24.74,One year,DSL,Credit card,No,Yes
+DEMO00163,Female,0,29,33.82,Month-to-month,Fiber optic,Mailed check,Yes,No
+DEMO00164,Male,0,30,111.88,One year,Fiber optic,Electronic check,Yes,No
+DEMO00165,Female,0,59,20.93,Month-to-month,Fiber optic,Bank transfer,Yes,No
+DEMO00166,Male,1,23,38.83,One year,DSL,Credit card,No,No
+DEMO00167,Female,1,12,23.13,Two year,DSL,Electronic check,Yes,No
+DEMO00168,Female,0,24,31.06,Month-to-month,DSL,Electronic check,Yes,Yes
+DEMO00169,Male,0,1,82.01,Month-to-month,Fiber optic,Credit card,No,Yes
+DEMO00170,Female,1,7,44.16,Month-to-month,No,Credit card,No,No
+DEMO00171,Male,0,6,76.92,Two year,Fiber optic,Electronic check,Yes,No
+DEMO00172,Female,1,56,79.02,One year,Fiber optic,Credit card,Yes,No
+DEMO00173,Male,0,52,104.94,Month-to-month,No,Credit card,No,Yes
+DEMO00174,Male,0,50,20.47,Month-to-month,Fiber optic,Credit card,No,Yes
+DEMO00175,Female,0,33,105.34,Month-to-month,DSL,Electronic check,No,No
+DEMO00176,Female,0,52,81.91,Month-to-month,No,Bank transfer,No,No
+DEMO00177,Male,1,11,36.27,Two year,Fiber optic,Credit card,Yes,No
+DEMO00178,Male,0,65,97.29,One year,DSL,Credit card,No,Yes
+DEMO00179,Female,1,36,105.55,Month-to-month,Fiber optic,Bank transfer,No,Yes
+DEMO00180,Female,0,68,45.43,Two year,No,Electronic check,No,Yes
+DEMO00181,Female,1,11,111.88,Month-to-month,DSL,Electronic check,Yes,Yes
+DEMO00182,Female,0,36,65.45,Two year,Fiber optic,Mailed check,Yes,No
+DEMO00183,Female,1,50,80.34,Month-to-month,DSL,Electronic check,Yes,No
+DEMO00184,Female,0,36,118.46,One year,DSL,Electronic check,Yes,Yes
+DEMO00185,Male,0,32,56.15,Two year,DSL,Electronic check,Yes,No
+DEMO00186,Male,1,12,101.32,Month-to-month,Fiber optic,Credit card,No,No
+DEMO00187,Female,0,27,51.84,One year,No,Bank transfer,Yes,Yes
+DEMO00188,Male,1,17,99.92,Two year,DSL,Bank transfer,No,No
+DEMO00189,Male,0,22,80.07,Month-to-month,DSL,Credit card,Yes,No
+DEMO00190,Male,1,49,41.64,Month-to-month,DSL,Mailed check,Yes,No
+DEMO00191,Male,1,46,61.4,One year,DSL,Mailed check,No,Yes
+DEMO00192,Male,0,44,51.76,Month-to-month,Fiber optic,Electronic check,No,Yes
+DEMO00193,Male,1,26,27.81,Month-to-month,Fiber optic,Mailed check,No,Yes
+DEMO00194,Female,0,70,22.98,Month-to-month,Fiber optic,Electronic check,No,Yes
+DEMO00195,Female,0,6,54.65,One year,Fiber optic,Bank transfer,Yes,Yes
+DEMO00196,Male,1,25,21.9,Month-to-month,Fiber optic,Credit card,Yes,No
+DEMO00197,Male,1,8,36.55,Month-to-month,DSL,Bank transfer,No,Yes
+DEMO00198,Female,1,24,92.52,Two year,DSL,Mailed check,No,No
+DEMO00199,Male,0,70,90.81,Month-to-month,No,Bank transfer,No,No
+DEMO00200,Female,0,26,93.86,Two year,Fiber optic,Credit card,Yes,No
+DEMO00201,Female,0,66,51.72,Month-to-month,No,Mailed check,No,Yes
+DEMO00202,Male,1,36,109.0,Two year,No,Mailed check,No,No
+DEMO00203,Male,1,51,79.38,One year,Fiber optic,Bank transfer,Yes,Yes
+DEMO00204,Female,1,33,32.6,Month-to-month,No,Electronic check,Yes,Yes
+DEMO00205,Male,1,19,34.37,Two year,Fiber optic,Credit card,No,No
+DEMO00206,Male,0,55,89.31,Month-to-month,DSL,Mailed check,No,Yes
+DEMO00207,Female,1,70,37.29,Month-to-month,DSL,Mailed check,No,Yes
+DEMO00208,Female,1,19,70.73,Month-to-month,DSL,Bank transfer,No,Yes
+DEMO00209,Male,1,56,119.18,One year,DSL,Electronic check,No,No
+DEMO00210,Male,0,19,20.4,Month-to-month,Fiber optic,Electronic check,Yes,Yes
+DEMO00211,Female,0,52,21.66,Month-to-month,Fiber optic,Electronic check,No,No
+DEMO00212,Female,0,57,119.31,Month-to-month,Fiber optic,Mailed check,Yes,Yes
+DEMO00213,Female,1,32,78.46,Month-to-month,Fiber optic,Bank transfer,No,Yes
+DEMO00214,Male,1,53,32.69,Month-to-month,DSL,Electronic check,Yes,Yes
+DEMO00215,Male,1,19,109.73,Month-to-month,Fiber optic,Mailed check,Yes,Yes
+DEMO00216,Male,0,5,108.04,Month-to-month,Fiber optic,Credit card,No,Yes
+DEMO00217,Female,1,7,73.62,Month-to-month,DSL,Credit card,No,Yes
+DEMO00218,Female,0,32,82.18,One year,DSL,Electronic check,No,Yes
+DEMO00219,Female,0,65,47.32,Month-to-month,DSL,Bank transfer,No,Yes
+DEMO00220,Female,1,9,25.05,One year,DSL,Electronic check,No,Yes
+DEMO00221,Female,1,33,79.46,Month-to-month,Fiber optic,Bank transfer,No,Yes
+DEMO00222,Male,0,51,49.48,Month-to-month,Fiber optic,Credit card,No,Yes
+DEMO00223,Female,0,14,86.36,Month-to-month,Fiber optic,Credit card,No,Yes
+DEMO00224,Female,1,52,103.62,Month-to-month,DSL,Electronic check,No,Yes
+DEMO00225,Female,0,22,21.82,Month-to-month,Fiber optic,Mailed check,No,Yes
+DEMO00226,Male,0,59,79.57,Two year,Fiber optic,Credit card,No,No
+DEMO00227,Male,1,42,43.13,Month-to-month,DSL,Credit card,Yes,Yes
+DEMO00228,Female,1,39,107.39,Month-to-month,Fiber optic,Mailed check,No,Yes
+DEMO00229,Female,1,12,45.37,One year,Fiber optic,Electronic check,Yes,No
+DEMO00230,Male,1,33,81.08,Month-to-month,Fiber optic,Mailed check,Yes,No
+DEMO00231,Female,1,62,75.35,Month-to-month,DSL,Bank transfer,No,Yes
+DEMO00232,Male,1,1,59.62,Month-to-month,Fiber optic,Mailed check,Yes,No
+DEMO00233,Male,1,55,87.76,Month-to-month,DSL,Credit card,No,Yes
+DEMO00234,Female,1,35,92.58,Month-to-month,DSL,Credit card,No,Yes
+DEMO00235,Male,0,52,76.69,One year,DSL,Credit card,Yes,Yes
+DEMO00236,Female,1,48,95.84,Two year,No,Electronic check,No,No
+DEMO00237,Female,1,31,118.34,Month-to-month,DSL,Credit card,Yes,No
+DEMO00238,Male,0,22,61.93,One year,Fiber optic,Credit card,No,No
+DEMO00239,Female,0,45,71.46,One year,DSL,Mailed check,No,No
+DEMO00240,Female,1,10,21.25,Month-to-month,No,Bank transfer,Yes,Yes
+DEMO00241,Female,1,42,99.6,One year,Fiber optic,Credit card,Yes,Yes
+DEMO00242,Male,1,6,72.02,One year,No,Credit card,Yes,Yes
+DEMO00243,Female,0,47,60.8,Two year,DSL,Bank transfer,No,No
+DEMO00244,Female,1,45,29.41,Two year,DSL,Electronic check,Yes,No
+DEMO00245,Female,1,6,108.97,Month-to-month,Fiber optic,Bank transfer,No,Yes
+DEMO00246,Male,1,55,59.5,Month-to-month,DSL,Bank transfer,Yes,No
+DEMO00247,Male,1,30,88.26,Month-to-month,Fiber optic,Electronic check,No,No
+DEMO00248,Male,0,57,34.94,Month-to-month,No,Credit card,Yes,No
+DEMO00249,Male,1,3,116.15,Month-to-month,Fiber optic,Electronic check,No,Yes
+DEMO00250,Male,0,13,37.84,Two year,No,Credit card,Yes,No
+DEMO00251,Female,0,36,39.95,Month-to-month,Fiber optic,Bank transfer,No,Yes
+DEMO00252,Female,0,13,105.9,Month-to-month,DSL,Mailed check,No,Yes
+DEMO00253,Male,0,24,111.26,Two year,Fiber optic,Electronic check,Yes,No
+DEMO00254,Female,1,48,41.21,Month-to-month,DSL,Electronic check,No,No
+DEMO00255,Female,0,10,66.98,Month-to-month,Fiber optic,Bank transfer,Yes,No
+DEMO00256,Female,0,49,93.35,Two year,DSL,Mailed check,No,No
+DEMO00257,Female,0,7,107.84,Month-to-month,DSL,Credit card,No,Yes
+DEMO00258,Male,0,12,57.91,Month-to-month,Fiber optic,Electronic check,No,Yes
+DEMO00259,Female,1,42,71.7,Month-to-month,DSL,Credit card,Yes,Yes
+DEMO00260,Male,1,57,94.17,Two year,DSL,Credit card,Yes,No
+DEMO00261,Female,0,12,93.11,Month-to-month,Fiber optic,Electronic check,Yes,Yes
+DEMO00262,Female,0,21,98.3,Month-to-month,DSL,Bank transfer,Yes,Yes
+DEMO00263,Male,1,67,76.99,Month-to-month,Fiber optic,Credit card,Yes,No
+DEMO00264,Female,1,72,30.46,Month-to-month,DSL,Mailed check,No,Yes
+DEMO00265,Female,0,42,110.4,Two year,DSL,Electronic check,No,No
+DEMO00266,Female,1,32,106.56,Month-to-month,DSL,Credit card,No,Yes
+DEMO00267,Male,0,25,99.81,Two year,Fiber optic,Mailed check,No,No
+DEMO00268,Male,0,44,29.99,Month-to-month,No,Electronic check,Yes,Yes
+DEMO00269,Female,1,43,40.44,Month-to-month,DSL,Credit card,No,Yes
+DEMO00270,Male,0,21,94.36,Two year,No,Bank transfer,Yes,No
+DEMO00271,Male,0,1,22.31,Month-to-month,Fiber optic,Electronic check,Yes,Yes
+DEMO00272,Female,0,11,117.92,Month-to-month,Fiber optic,Mailed check,No,Yes
+DEMO00273,Male,0,69,57.71,Two year,Fiber optic,Electronic check,No,Yes
+DEMO00274,Male,1,30,91.93,Month-to-month,Fiber optic,Credit card,No,Yes
+DEMO00275,Female,0,35,108.76,Month-to-month,Fiber optic,Electronic check,Yes,No
+DEMO00276,Female,0,34,59.46,Two year,Fiber optic,Credit card,No,No
+DEMO00277,Female,0,57,51.91,Month-to-month,Fiber optic,Bank transfer,Yes,No
+DEMO00278,Male,0,4,80.87,Month-to-month,DSL,Bank transfer,Yes,No
+DEMO00279,Male,1,6,78.1,Month-to-month,DSL,Credit card,No,Yes
+DEMO00280,Female,1,20,60.91,Month-to-month,Fiber optic,Credit card,Yes,No
+DEMO00281,Male,0,35,80.18,Month-to-month,DSL,Electronic check,No,Yes
+DEMO00282,Female,1,48,113.54,One year,DSL,Electronic check,No,Yes
+DEMO00283,Female,0,35,66.76,Month-to-month,DSL,Electronic check,Yes,Yes
+DEMO00284,Male,0,32,39.67,One year,DSL,Bank transfer,No,No
+DEMO00285,Male,1,68,57.72,Month-to-month,Fiber optic,Bank transfer,No,Yes
+DEMO00286,Female,0,11,59.41,Month-to-month,Fiber optic,Electronic check,No,Yes
+DEMO00287,Female,1,41,33.11,Month-to-month,Fiber optic,Electronic check,No,No
+DEMO00288,Female,1,39,36.29,One year,DSL,Bank transfer,No,Yes
+DEMO00289,Female,1,34,88.46,Month-to-month,Fiber optic,Bank transfer,Yes,No
+DEMO00290,Male,0,58,53.95,Month-to-month,Fiber optic,Mailed check,No,No
+DEMO00291,Male,0,19,115.49,Two year,Fiber optic,Credit card,No,No
+DEMO00292,Female,1,69,44.36,One year,Fiber optic,Credit card,Yes,No
+DEMO00293,Female,1,24,29.89,Month-to-month,Fiber optic,Credit card,No,No
+DEMO00294,Male,0,39,95.35,Two year,Fiber optic,Mailed check,No,Yes
+DEMO00295,Female,0,38,108.1,Month-to-month,No,Credit card,No,No
+DEMO00296,Male,1,62,47.81,Month-to-month,Fiber optic,Bank transfer,No,No
+DEMO00297,Female,0,32,40.21,Month-to-month,Fiber optic,Bank transfer,No,No
+DEMO00298,Female,0,20,38.58,Month-to-month,Fiber optic,Mailed check,No,Yes
+DEMO00299,Female,1,1,72.2,Month-to-month,DSL,Credit card,No,No
+DEMO00300,Female,1,26,66.84,One year,No,Bank transfer,No,Yes
+DEMO00301,Female,1,60,45.94,Month-to-month,DSL,Electronic check,Yes,Yes
+DEMO00302,Male,1,0,24.52,Two year,DSL,Credit card,Yes,No
+DEMO00303,Female,1,65,68.15,Two year,No,Electronic check,No,Yes
+DEMO00304,Male,0,39,115.93,One year,Fiber optic,Bank transfer,No,No
+DEMO00305,Male,1,10,85.25,One year,DSL,Bank transfer,No,Yes
+DEMO00306,Male,0,22,69.55,One year,DSL,Bank transfer,Yes,No
+DEMO00307,Male,0,40,31.07,Two year,DSL,Electronic check,Yes,No
+DEMO00308,Female,1,23,45.24,Month-to-month,Fiber optic,Mailed check,No,Yes
+DEMO00309,Female,1,7,49.48,Month-to-month,DSL,Credit card,No,Yes
+DEMO00310,Male,1,48,96.48,Month-to-month,No,Electronic check,Yes,Yes
+DEMO00311,Female,1,49,107.67,Month-to-month,No,Bank transfer,No,No
+DEMO00312,Male,0,8,110.16,Month-to-month,Fiber optic,Credit card,No,No
+DEMO00313,Male,0,20,118.46,One year,Fiber optic,Credit card,No,Yes
+DEMO00314,Female,0,17,118.24,Month-to-month,DSL,Bank transfer,Yes,No
+DEMO00315,Female,0,48,115.3,Two year,DSL,Mailed check,No,No
+DEMO00316,Female,0,53,27.18,Month-to-month,Fiber optic,Bank transfer,No,Yes
+DEMO00317,Female,0,53,33.78,Month-to-month,DSL,Mailed check,No,No
+DEMO00318,Female,0,68,50.45,Month-to-month,DSL,Bank transfer,Yes,Yes
+DEMO00319,Male,1,56,75.29,Month-to-month,DSL,Bank transfer,No,Yes
+DEMO00320,Male,1,23,29.7,Month-to-month,DSL,Bank transfer,No,Yes
+DEMO00321,Female,0,7,104.58,Month-to-month,Fiber optic,Electronic check,Yes,Yes
+DEMO00322,Male,0,44,81.68,Month-to-month,Fiber optic,Credit card,No,No
+DEMO00323,Male,0,66,74.24,Month-to-month,Fiber optic,Bank transfer,No,Yes
+DEMO00324,Male,0,71,36.53,Month-to-month,Fiber optic,Credit card,No,Yes
+DEMO00325,Male,1,16,45.33,Month-to-month,Fiber optic,Bank transfer,Yes,Yes
+DEMO00326,Female,1,17,36.03,Month-to-month,Fiber optic,Credit card,No,No
+DEMO00327,Male,1,2,105.19,Month-to-month,Fiber optic,Credit card,Yes,Yes
+DEMO00328,Female,0,10,78.42,Month-to-month,Fiber optic,Credit card,No,Yes
+DEMO00329,Female,0,40,93.51,Month-to-month,DSL,Bank transfer,No,Yes
+DEMO00330,Female,0,39,49.6,Month-to-month,No,Bank transfer,Yes,Yes
+DEMO00331,Female,1,27,57.13,One year,DSL,Electronic check,Yes,No
+DEMO00332,Male,1,22,60.49,Two year,DSL,Mailed check,Yes,No
+DEMO00333,Female,1,60,96.0,Two year,DSL,Mailed check,No,No
+DEMO00334,Male,1,33,97.24,Month-to-month,Fiber optic,Credit card,No,No
+DEMO00335,Male,1,59,40.68,Month-to-month,Fiber optic,Bank transfer,No,Yes
+DEMO00336,Female,1,70,114.15,Month-to-month,Fiber optic,Mailed check,Yes,Yes
+DEMO00337,Male,0,23,32.07,One year,No,Electronic check,Yes,No
+DEMO00338,Male,0,14,109.61,One year,DSL,Bank transfer,Yes,Yes
+DEMO00339,Male,0,69,30.04,Two year,Fiber optic,Mailed check,No,No
+DEMO00340,Female,0,46,46.45,Two year,DSL,Electronic check,No,No
+DEMO00341,Female,1,21,104.65,Month-to-month,Fiber optic,Mailed check,No,No
+DEMO00342,Female,0,45,37.95,One year,DSL,Credit card,Yes,No
+DEMO00343,Male,0,37,61.36,Two year,DSL,Electronic check,No,No
+DEMO00344,Male,0,66,64.99,Month-to-month,Fiber optic,Mailed check,Yes,Yes
+DEMO00345,Male,1,18,44.53,Two year,Fiber optic,Bank transfer,No,No
+DEMO00346,Female,1,72,91.02,Month-to-month,Fiber optic,Electronic check,No,No
+DEMO00347,Male,0,68,105.13,Two year,Fiber optic,Electronic check,No,No
+DEMO00348,Female,0,13,107.46,One year,Fiber optic,Credit card,No,No
+DEMO00349,Male,1,12,53.93,Month-to-month,Fiber optic,Bank transfer,Yes,No
+DEMO00350,Male,1,38,73.09,One year,DSL,Electronic check,No,No
+DEMO00351,Female,1,3,44.84,Month-to-month,DSL,Electronic check,Yes,No
+DEMO00352,Female,1,21,44.48,One year,DSL,Mailed check,No,No
+DEMO00353,Female,1,31,36.13,One year,DSL,Bank transfer,Yes,No
+DEMO00354,Male,1,70,114.0,One year,Fiber optic,Bank transfer,Yes,Yes
+DEMO00355,Male,1,72,108.8,Two year,Fiber optic,Electronic check,Yes,No
+DEMO00356,Female,0,11,97.74,Month-to-month,Fiber optic,Bank transfer,Yes,Yes
+DEMO00357,Female,1,65,71.77,Month-to-month,Fiber optic,Credit card,No,No
+DEMO00358,Female,0,6,69.06,Month-to-month,Fiber optic,Electronic check,No,Yes
+DEMO00359,Female,0,54,72.97,Month-to-month,Fiber optic,Electronic check,Yes,Yes
+DEMO00360,Male,1,61,73.66,Month-to-month,DSL,Credit card,No,Yes
+DEMO00361,Female,0,65,63.46,Month-to-month,DSL,Bank transfer,No,No
+DEMO00362,Male,0,16,33.18,Month-to-month,Fiber optic,Credit card,Yes,Yes
+DEMO00363,Female,1,65,32.57,Month-to-month,Fiber optic,Mailed check,No,Yes
+DEMO00364,Male,0,8,115.22,Two year,DSL,Mailed check,No,No
+DEMO00365,Male,1,37,68.2,Month-to-month,DSL,Electronic check,No,Yes
+DEMO00366,Female,0,34,115.32,Two year,Fiber optic,Electronic check,No,No
+DEMO00367,Female,1,23,36.36,Month-to-month,Fiber optic,Mailed check,No,Yes
+DEMO00368,Male,1,1,75.44,Month-to-month,DSL,Electronic check,Yes,Yes
+DEMO00369,Female,1,56,40.77,Month-to-month,Fiber optic,Credit card,Yes,No
+DEMO00370,Female,1,24,45.32,Month-to-month,No,Bank transfer,No,No
+DEMO00371,Male,0,48,23.01,Month-to-month,DSL,Credit card,No,Yes
+DEMO00372,Female,1,29,31.9,Month-to-month,No,Bank transfer,No,No
+DEMO00373,Male,1,27,111.68,Month-to-month,DSL,Mailed check,Yes,No
+DEMO00374,Male,1,64,52.15,Month-to-month,Fiber optic,Bank transfer,Yes,Yes
+DEMO00375,Female,1,6,80.81,One year,Fiber optic,Electronic check,Yes,Yes
+DEMO00376,Female,1,53,66.5,Month-to-month,DSL,Credit card,Yes,Yes
+DEMO00377,Female,1,54,60.05,Two year,No,Bank transfer,Yes,No
+DEMO00378,Female,0,27,73.19,Month-to-month,Fiber optic,Electronic check,No,Yes
+DEMO00379,Female,1,19,38.72,Two year,No,Bank transfer,No,No
+DEMO00380,Male,0,0,118.86,One year,DSL,Bank transfer,No,No
+DEMO00381,Female,1,68,101.83,Two year,No,Electronic check,No,No
+DEMO00382,Female,1,69,94.16,Two year,No,Electronic check,Yes,No
+DEMO00383,Female,1,17,66.88,Month-to-month,Fiber optic,Credit card,No,No
+DEMO00384,Female,0,2,35.29,Month-to-month,DSL,Mailed check,Yes,Yes
+DEMO00385,Female,0,8,112.07,Month-to-month,Fiber optic,Bank transfer,No,No
+DEMO00386,Female,0,4,54.14,Two year,Fiber optic,Electronic check,Yes,No
+DEMO00387,Male,1,60,25.01,One year,No,Bank transfer,No,Yes
+DEMO00388,Male,1,65,54.24,Month-to-month,Fiber optic,Electronic check,No,No
+DEMO00389,Male,0,11,99.45,Two year,DSL,Mailed check,No,Yes
+DEMO00390,Male,0,54,82.27,Month-to-month,DSL,Bank transfer,No,Yes
+DEMO00391,Male,0,13,95.08,One year,Fiber optic,Mailed check,No,No
+DEMO00392,Female,0,26,99.36,One year,No,Bank transfer,Yes,Yes
+DEMO00393,Female,0,43,41.2,Month-to-month,DSL,Electronic check,No,Yes
+DEMO00394,Male,0,52,112.38,One year,Fiber optic,Mailed check,No,No
+DEMO00395,Female,0,63,63.8,Two year,No,Credit card,No,No
+DEMO00396,Male,0,3,83.9,Month-to-month,DSL,Mailed check,No,Yes
+DEMO00397,Male,0,14,20.23,Month-to-month,DSL,Electronic check,Yes,Yes
+DEMO00398,Female,1,20,119.34,Month-to-month,Fiber optic,Credit card,No,Yes
+DEMO00399,Male,1,22,48.09,One year,Fiber optic,Credit card,No,No
+DEMO00400,Male,1,72,26.21,Month-to-month,DSL,Bank transfer,Yes,Yes
+DEMO00401,Male,1,56,65.83,Two year,Fiber optic,Credit card,Yes,No
+DEMO00402,Female,0,23,32.9,Two year,Fiber optic,Credit card,Yes,Yes
+DEMO00403,Female,1,70,35.23,Month-to-month,No,Bank transfer,No,Yes
+DEMO00404,Female,1,36,83.23,Month-to-month,No,Bank transfer,Yes,Yes
+DEMO00405,Female,0,36,59.29,One year,Fiber optic,Electronic check,Yes,No
+DEMO00406,Male,0,31,112.19,One year,Fiber optic,Bank transfer,Yes,No
+DEMO00407,Male,0,10,51.92,Month-to-month,DSL,Mailed check,No,Yes
+DEMO00408,Female,1,68,92.62,Month-to-month,Fiber optic,Credit card,Yes,No
+DEMO00409,Male,1,1,66.11,Month-to-month,DSL,Mailed check,Yes,Yes
+DEMO00410,Male,0,12,86.0,Two year,Fiber optic,Credit card,No,Yes
+DEMO00411,Female,1,16,79.97,Month-to-month,DSL,Bank transfer,Yes,No
+DEMO00412,Female,0,20,67.28,Two year,Fiber optic,Bank transfer,No,No
+DEMO00413,Male,1,9,115.01,Month-to-month,DSL,Credit card,No,No
+DEMO00414,Male,0,1,54.27,Two year,DSL,Mailed check,No,No
+DEMO00415,Male,1,49,37.72,Month-to-month,DSL,Mailed check,No,Yes
+DEMO00416,Male,0,70,87.81,Month-to-month,Fiber optic,Mailed check,No,Yes
+DEMO00417,Male,1,8,104.6,Two year,Fiber optic,Credit card,Yes,Yes
+DEMO00418,Male,0,21,24.03,Two year,DSL,Credit card,Yes,No
+DEMO00419,Female,1,36,64.96,Month-to-month,No,Electronic check,Yes,No
+DEMO00420,Male,0,67,109.25,Month-to-month,No,Mailed check,Yes,Yes
+DEMO00421,Male,1,50,94.96,Month-to-month,DSL,Mailed check,No,Yes
+DEMO00422,Female,1,55,119.18,Month-to-month,Fiber optic,Bank transfer,Yes,No
+DEMO00423,Male,1,42,73.14,Month-to-month,Fiber optic,Electronic check,Yes,No
+DEMO00424,Male,0,30,86.0,Two year,DSL,Bank transfer,No,Yes
+DEMO00425,Female,1,14,50.25,Month-to-month,Fiber optic,Bank transfer,No,Yes
+DEMO00426,Female,0,63,114.75,One year,DSL,Electronic check,Yes,Yes
+DEMO00427,Male,0,58,56.63,Month-to-month,No,Electronic check,Yes,Yes
+DEMO00428,Male,0,1,93.85,Month-to-month,No,Bank transfer,Yes,Yes
+DEMO00429,Male,0,52,60.31,One year,Fiber optic,Mailed check,Yes,Yes
+DEMO00430,Female,1,6,76.18,Month-to-month,Fiber optic,Credit card,No,Yes
+DEMO00431,Male,0,53,91.98,One year,Fiber optic,Credit card,No,Yes
+DEMO00432,Female,1,60,70.89,Month-to-month,No,Credit card,No,Yes
+DEMO00433,Female,1,9,110.71,Two year,DSL,Bank transfer,No,No
+DEMO00434,Female,0,31,61.93,One year,DSL,Credit card,No,No
+DEMO00435,Male,1,9,84.71,Two year,Fiber optic,Electronic check,No,No
+DEMO00436,Male,0,41,54.24,Month-to-month,DSL,Mailed check,Yes,Yes
+DEMO00437,Female,0,67,60.82,Month-to-month,DSL,Electronic check,Yes,Yes
+DEMO00438,Female,1,5,64.01,Month-to-month,DSL,Bank transfer,No,No
+DEMO00439,Female,1,29,32.58,Month-to-month,Fiber optic,Bank transfer,No,Yes
+DEMO00440,Female,1,71,29.17,Month-to-month,DSL,Mailed check,Yes,Yes
+DEMO00441,Female,0,21,86.75,Month-to-month,DSL,Mailed check,Yes,No
+DEMO00442,Male,1,9,85.55,Month-to-month,DSL,Bank transfer,Yes,No
+DEMO00443,Female,0,35,86.29,Month-to-month,Fiber optic,Electronic check,Yes,No
+DEMO00444,Female,0,37,21.98,Month-to-month,No,Bank transfer,No,Yes
+DEMO00445,Female,1,48,52.65,Month-to-month,DSL,Bank transfer,No,Yes
+DEMO00446,Male,0,22,39.78,Month-to-month,Fiber optic,Electronic check,No,No
+DEMO00447,Female,0,69,97.82,One year,Fiber optic,Electronic check,Yes,No
+DEMO00448,Female,0,38,106.06,Month-to-month,DSL,Mailed check,Yes,No
+DEMO00449,Male,0,20,44.67,Month-to-month,Fiber optic,Bank transfer,No,No
+DEMO00450,Female,1,70,86.78,Month-to-month,Fiber optic,Mailed check,No,Yes
+DEMO00451,Female,0,67,32.94,One year,Fiber optic,Mailed check,Yes,No
+DEMO00452,Male,1,36,47.52,Month-to-month,DSL,Bank transfer,Yes,Yes
+DEMO00453,Male,0,1,33.87,One year,DSL,Electronic check,No,Yes
+DEMO00454,Male,1,43,48.35,Two year,No,Bank transfer,No,No
+DEMO00455,Female,1,40,87.47,Month-to-month,Fiber optic,Electronic check,No,No
+DEMO00456,Female,0,10,111.03,Two year,No,Electronic check,No,No
+DEMO00457,Male,1,46,40.25,One year,No,Electronic check,No,No
+DEMO00458,Male,1,61,74.21,Month-to-month,DSL,Mailed check,No,Yes
+DEMO00459,Male,1,7,90.14,Month-to-month,Fiber optic,Electronic check,Yes,Yes
+DEMO00460,Male,0,52,115.29,One year,Fiber optic,Credit card,No,Yes
+DEMO00461,Male,1,10,81.01,Two year,Fiber optic,Mailed check,No,No
+DEMO00462,Male,1,54,45.51,Month-to-month,DSL,Credit card,Yes,No
+DEMO00463,Male,0,30,82.55,Month-to-month,DSL,Credit card,No,Yes
+DEMO00464,Male,0,0,52.05,One year,Fiber optic,Credit card,No,Yes
+DEMO00465,Male,1,70,117.61,Month-to-month,Fiber optic,Credit card,Yes,No
+DEMO00466,Male,1,12,59.97,One year,Fiber optic,Electronic check,Yes,Yes
+DEMO00467,Female,0,43,88.54,Month-to-month,DSL,Mailed check,No,No
+DEMO00468,Male,0,13,22.32,One year,DSL,Bank transfer,No,No
+DEMO00469,Female,0,68,60.01,Two year,No,Bank transfer,No,No
+DEMO00470,Female,1,53,107.51,One year,Fiber optic,Electronic check,No,Yes
+DEMO00471,Female,1,58,81.02,One year,Fiber optic,Bank transfer,No,No
+DEMO00472,Male,1,31,64.39,One year,Fiber optic,Credit card,No,No
+DEMO00473,Female,0,34,113.59,Two year,Fiber optic,Credit card,No,No
+DEMO00474,Female,0,46,105.4,Two year,Fiber optic,Mailed check,No,Yes
+DEMO00475,Female,0,57,52.22,Month-to-month,Fiber optic,Electronic check,No,Yes
+DEMO00476,Female,1,61,74.45,One year,Fiber optic,Mailed check,No,No
+DEMO00477,Female,0,1,68.98,Month-to-month,No,Mailed check,No,Yes
+DEMO00478,Female,0,48,83.22,Two year,No,Mailed check,Yes,No
+DEMO00479,Male,1,7,53.41,One year,Fiber optic,Mailed check,No,Yes
+DEMO00480,Female,1,21,44.42,Month-to-month,Fiber optic,Mailed check,No,No
+DEMO00481,Male,0,60,111.27,Month-to-month,Fiber optic,Electronic check,Yes,Yes
+DEMO00482,Male,0,18,112.39,Month-to-month,Fiber optic,Mailed check,No,No
+DEMO00483,Male,0,58,104.33,One year,Fiber optic,Mailed check,No,No
+DEMO00484,Male,1,33,117.82,Month-to-month,Fiber optic,Electronic check,Yes,No
+DEMO00485,Male,1,16,94.5,Month-to-month,Fiber optic,Credit card,Yes,No
+DEMO00486,Male,1,24,96.47,Two year,Fiber optic,Bank transfer,No,No
+DEMO00487,Female,0,38,96.26,One year,Fiber optic,Credit card,No,No
+DEMO00488,Male,0,55,68.06,Month-to-month,DSL,Bank transfer,Yes,Yes
+DEMO00489,Female,1,44,65.65,Month-to-month,Fiber optic,Electronic check,No,No
+DEMO00490,Male,1,68,44.02,Two year,Fiber optic,Credit card,Yes,No
+DEMO00491,Male,0,63,84.48,One year,DSL,Mailed check,No,No
+DEMO00492,Male,1,54,48.93,One year,No,Bank transfer,No,No
+DEMO00493,Male,1,44,45.78,Month-to-month,Fiber optic,Mailed check,No,Yes
+DEMO00494,Female,0,21,78.6,Month-to-month,DSL,Mailed check,No,No
+DEMO00495,Female,1,30,61.0,Month-to-month,Fiber optic,Mailed check,No,Yes
+DEMO00496,Male,0,8,41.89,One year,Fiber optic,Mailed check,No,Yes
+DEMO00497,Female,1,27,101.61,Month-to-month,Fiber optic,Bank transfer,Yes,Yes
+DEMO00498,Female,0,67,106.06,Month-to-month,Fiber optic,Bank transfer,Yes,Yes
+DEMO00499,Female,1,31,36.77,One year,No,Electronic check,Yes,No
+DEMO00500,Male,1,8,20.75,Two year,Fiber optic,Electronic check,No,No
+DEMO00501,Female,0,47,53.61,One year,Fiber optic,Credit card,No,Yes
+DEMO00502,Male,0,70,99.75,Month-to-month,DSL,Bank transfer,No,Yes
+DEMO00503,Female,1,63,103.92,Month-to-month,Fiber optic,Credit card,Yes,No
+DEMO00504,Female,1,20,33.83,Month-to-month,Fiber optic,Bank transfer,Yes,No
+DEMO00505,Female,1,33,97.43,Month-to-month,Fiber optic,Bank transfer,No,Yes
+DEMO00506,Female,1,38,31.57,Month-to-month,Fiber optic,Credit card,No,No
+DEMO00507,Male,1,18,59.01,Month-to-month,Fiber optic,Bank transfer,Yes,Yes
+DEMO00508,Male,1,19,119.86,One year,Fiber optic,Mailed check,Yes,No
+DEMO00509,Male,1,17,39.26,Two year,DSL,Bank transfer,Yes,No
+DEMO00510,Female,0,72,35.4,Two year,No,Electronic check,No,No
+DEMO00511,Male,1,54,62.28,Month-to-month,Fiber optic,Mailed check,Yes,Yes
+DEMO00512,Male,0,61,81.97,Month-to-month,No,Bank transfer,Yes,Yes
+DEMO00513,Male,1,59,113.29,Month-to-month,No,Electronic check,No,No
+DEMO00514,Male,0,70,118.08,Month-to-month,No,Bank transfer,Yes,Yes
+DEMO00515,Male,0,7,26.96,Month-to-month,Fiber optic,Bank transfer,No,Yes
+DEMO00516,Male,1,64,33.8,Month-to-month,Fiber optic,Mailed check,Yes,No
+DEMO00517,Female,1,4,99.07,One year,DSL,Electronic check,No,Yes
+DEMO00518,Female,1,34,47.06,Month-to-month,Fiber optic,Bank transfer,No,Yes
+DEMO00519,Male,1,43,108.48,Two year,Fiber optic,Credit card,Yes,No
+DEMO00520,Male,0,26,86.35,Month-to-month,Fiber optic,Bank transfer,Yes,No
+DEMO00521,Female,1,10,31.18,Month-to-month,No,Mailed check,No,Yes
+DEMO00522,Female,0,14,103.25,Month-to-month,DSL,Bank transfer,No,Yes
+DEMO00523,Male,0,60,37.64,Month-to-month,Fiber optic,Mailed check,Yes,Yes
+DEMO00524,Male,0,23,62.35,Month-to-month,Fiber optic,Mailed check,Yes,Yes
+DEMO00525,Female,1,22,75.22,Two year,Fiber optic,Mailed check,Yes,No
+DEMO00526,Male,1,67,70.08,Month-to-month,DSL,Electronic check,No,Yes
+DEMO00527,Male,1,10,88.62,Month-to-month,DSL,Credit card,No,Yes
+DEMO00528,Male,0,66,85.27,One year,Fiber optic,Bank transfer,No,No
+DEMO00529,Male,1,67,119.2,Month-to-month,Fiber optic,Electronic check,Yes,Yes
+DEMO00530,Female,0,43,119.94,One year,DSL,Credit card,No,Yes
+DEMO00531,Female,0,12,71.65,Month-to-month,DSL,Electronic check,No,No
+DEMO00532,Male,0,11,29.52,Two year,Fiber optic,Bank transfer,Yes,No
+DEMO00533,Female,0,20,92.78,Month-to-month,DSL,Electronic check,Yes,Yes
+DEMO00534,Female,0,42,117.67,Month-to-month,Fiber optic,Mailed check,No,Yes
+DEMO00535,Female,0,11,51.83,One year,Fiber optic,Bank transfer,No,Yes
+DEMO00536,Male,1,33,66.12,Two year,DSL,Credit card,No,Yes
+DEMO00537,Male,0,8,62.48,Month-to-month,Fiber optic,Credit card,No,Yes
+DEMO00538,Female,0,39,25.14,One year,DSL,Credit card,No,No
+DEMO00539,Male,1,1,87.23,Month-to-month,DSL,Electronic check,Yes,Yes
+DEMO00540,Female,0,51,55.33,Month-to-month,No,Electronic check,Yes,No
+DEMO00541,Female,0,4,98.75,Month-to-month,Fiber optic,Credit card,Yes,Yes
+DEMO00542,Male,0,14,103.21,One year,No,Credit card,No,No
+DEMO00543,Male,1,12,102.12,Month-to-month,DSL,Mailed check,No,Yes
+DEMO00544,Female,1,60,61.67,One year,DSL,Electronic check,Yes,Yes
+DEMO00545,Female,0,3,52.15,Month-to-month,Fiber optic,Bank transfer,Yes,No
+DEMO00546,Male,0,31,94.88,Two year,Fiber optic,Electronic check,No,Yes
+DEMO00547,Female,0,43,100.14,Two year,No,Electronic check,No,No
+DEMO00548,Female,1,37,69.13,Month-to-month,DSL,Credit card,No,No
+DEMO00549,Female,1,49,109.3,Month-to-month,No,Mailed check,Yes,Yes
+DEMO00550,Female,0,58,34.39,Month-to-month,No,Electronic check,No,No
+DEMO00551,Male,0,28,107.91,Two year,Fiber optic,Bank transfer,No,No
+DEMO00552,Female,1,60,29.61,Month-to-month,DSL,Mailed check,No,No
+DEMO00553,Female,0,23,35.35,Month-to-month,Fiber optic,Bank transfer,No,Yes
+DEMO00554,Female,1,71,73.38,Month-to-month,DSL,Credit card,No,Yes
+DEMO00555,Female,0,36,26.75,One year,Fiber optic,Electronic check,No,No
+DEMO00556,Female,1,53,25.28,Month-to-month,Fiber optic,Bank transfer,No,No
+DEMO00557,Female,1,63,20.05,Month-to-month,No,Credit card,No,Yes
+DEMO00558,Female,1,57,63.63,Two year,Fiber optic,Mailed check,No,No
+DEMO00559,Male,1,62,97.46,Month-to-month,Fiber optic,Credit card,No,Yes
+DEMO00560,Male,1,39,23.48,Two year,Fiber optic,Mailed check,No,No
+DEMO00561,Male,0,3,85.23,Month-to-month,Fiber optic,Mailed check,Yes,Yes
+DEMO00562,Female,1,35,102.31,Month-to-month,No,Credit card,Yes,Yes
+DEMO00563,Male,1,13,36.8,Two year,DSL,Bank transfer,No,No
+DEMO00564,Female,0,64,34.69,One year,No,Credit card,No,No
+DEMO00565,Male,0,17,106.08,One year,Fiber optic,Credit card,No,No
+DEMO00566,Female,1,16,102.31,Month-to-month,No,Bank transfer,No,Yes
+DEMO00567,Male,1,18,73.89,Month-to-month,Fiber optic,Electronic check,No,Yes
+DEMO00568,Female,1,46,101.92,Month-to-month,Fiber optic,Mailed check,No,Yes
+DEMO00569,Female,0,41,29.28,Month-to-month,DSL,Credit card,Yes,No
+DEMO00570,Female,1,69,59.45,Month-to-month,Fiber optic,Bank transfer,Yes,No
+DEMO00571,Male,1,30,93.78,Month-to-month,DSL,Mailed check,No,Yes
+DEMO00572,Female,1,20,45.75,Month-to-month,DSL,Mailed check,Yes,No
+DEMO00573,Female,1,3,95.23,Month-to-month,Fiber optic,Credit card,No,Yes
+DEMO00574,Male,0,0,70.42,Month-to-month,DSL,Electronic check,No,Yes
+DEMO00575,Female,0,27,95.03,Month-to-month,Fiber optic,Electronic check,No,Yes
+DEMO00576,Female,1,67,66.47,Two year,Fiber optic,Credit card,Yes,No
+DEMO00577,Female,0,38,56.79,One year,DSL,Mailed check,No,No
+DEMO00578,Female,0,65,41.92,Month-to-month,Fiber optic,Credit card,Yes,No
+DEMO00579,Female,0,7,40.84,One year,DSL,Bank transfer,No,No
+DEMO00580,Female,0,6,95.15,Two year,Fiber optic,Credit card,Yes,No
+DEMO00581,Male,0,60,31.89,Month-to-month,Fiber optic,Bank transfer,No,Yes
+DEMO00582,Female,1,7,28.6,Month-to-month,Fiber optic,Credit card,No,Yes
+DEMO00583,Male,0,3,37.63,Month-to-month,Fiber optic,Credit card,Yes,Yes
+DEMO00584,Female,0,29,37.53,Month-to-month,No,Electronic check,Yes,Yes
+DEMO00585,Male,0,67,102.31,One year,Fiber optic,Credit card,No,Yes
+DEMO00586,Female,1,50,59.85,Two year,Fiber optic,Bank transfer,Yes,Yes
+DEMO00587,Female,1,7,119.04,Month-to-month,Fiber optic,Electronic check,Yes,No
+DEMO00588,Female,0,61,33.72,One year,Fiber optic,Electronic check,No,No
+DEMO00589,Male,0,61,85.35,Month-to-month,DSL,Mailed check,No,Yes
+DEMO00590,Male,0,58,64.87,One year,Fiber optic,Electronic check,No,Yes
+DEMO00591,Male,1,65,59.29,One year,DSL,Mailed check,No,No
+DEMO00592,Male,0,17,107.51,Month-to-month,Fiber optic,Credit card,No,Yes
+DEMO00593,Female,0,71,117.56,Month-to-month,DSL,Mailed check,No,No
+DEMO00594,Male,1,23,107.29,One year,DSL,Electronic check,No,No
+DEMO00595,Male,1,58,39.23,Two year,No,Mailed check,No,No
+DEMO00596,Male,0,42,42.08,Month-to-month,No,Electronic check,Yes,Yes
+DEMO00597,Male,0,56,85.61,Month-to-month,No,Credit card,Yes,Yes
+DEMO00598,Female,0,45,48.91,Month-to-month,No,Electronic check,No,Yes
+DEMO00599,Female,1,46,93.47,One year,Fiber optic,Credit card,Yes,No
+DEMO00600,Female,1,44,76.64,One year,DSL,Mailed check,No,Yes
+DEMO00601,Male,0,56,75.09,One year,DSL,Electronic check,Yes,Yes
+DEMO00602,Male,1,53,102.85,One year,Fiber optic,Bank transfer,No,Yes
+DEMO00603,Male,0,9,91.05,Two year,DSL,Mailed check,Yes,Yes
+DEMO00604,Male,0,60,22.66,Two year,No,Credit card,No,No
+DEMO00605,Female,1,39,24.95,Month-to-month,DSL,Bank transfer,No,Yes
+DEMO00606,Female,0,23,80.16,One year,DSL,Credit card,No,No
+DEMO00607,Female,1,37,68.62,Month-to-month,DSL,Mailed check,Yes,Yes
+DEMO00608,Male,0,70,46.02,Month-to-month,DSL,Electronic check,Yes,Yes
+DEMO00609,Male,1,62,61.87,Two year,DSL,Electronic check,No,Yes
+DEMO00610,Male,0,60,95.79,One year,Fiber optic,Mailed check,Yes,No
+DEMO00611,Male,0,33,102.66,Two year,DSL,Mailed check,No,No
+DEMO00612,Female,1,57,76.12,Month-to-month,Fiber optic,Credit card,Yes,Yes
+DEMO00613,Male,0,28,58.54,Month-to-month,No,Mailed check,Yes,Yes
+DEMO00614,Male,1,50,47.07,Month-to-month,Fiber optic,Credit card,No,No
+DEMO00615,Male,1,46,72.19,Month-to-month,Fiber optic,Electronic check,No,Yes
+DEMO00616,Male,0,18,51.47,Month-to-month,Fiber optic,Mailed check,Yes,Yes
+DEMO00617,Male,1,19,76.41,Month-to-month,DSL,Credit card,No,No
+DEMO00618,Female,0,4,87.67,Month-to-month,DSL,Electronic check,Yes,Yes
+DEMO00619,Male,1,10,26.61,Two year,No,Mailed check,No,Yes
+DEMO00620,Female,1,31,20.11,Month-to-month,Fiber optic,Credit card,No,No
+DEMO00621,Male,0,34,41.23,Month-to-month,DSL,Bank transfer,No,Yes
+DEMO00622,Male,1,12,109.45,One year,Fiber optic,Credit card,No,Yes
+DEMO00623,Male,0,30,84.63,Month-to-month,Fiber optic,Bank transfer,Yes,Yes
+DEMO00624,Female,1,44,37.2,Two year,Fiber optic,Credit card,No,Yes
+DEMO00625,Female,1,16,109.03,One year,Fiber optic,Credit card,No,No
+DEMO00626,Male,0,24,67.0,Month-to-month,No,Credit card,No,No
+DEMO00627,Male,1,26,67.61,One year,Fiber optic,Electronic check,No,No
+DEMO00628,Female,1,36,113.55,One year,Fiber optic,Bank transfer,No,Yes
+DEMO00629,Male,0,26,25.95,One year,DSL,Electronic check,No,No
+DEMO00630,Male,1,53,41.52,Two year,DSL,Electronic check,No,No
+DEMO00631,Male,1,23,78.58,One year,No,Mailed check,No,Yes
+DEMO00632,Female,0,31,39.55,One year,Fiber optic,Bank transfer,No,No
+DEMO00633,Male,1,27,87.95,Month-to-month,Fiber optic,Mailed check,No,Yes
+DEMO00634,Female,1,13,41.41,One year,Fiber optic,Credit card,No,No
+DEMO00635,Male,0,50,29.92,Two year,DSL,Mailed check,Yes,No
+DEMO00636,Male,0,17,40.7,One year,Fiber optic,Bank transfer,No,Yes
+DEMO00637,Female,0,21,62.27,One year,DSL,Credit card,Yes,No
+DEMO00638,Male,0,57,37.61,Month-to-month,Fiber optic,Credit card,No,No
+DEMO00639,Female,1,69,33.47,One year,Fiber optic,Electronic check,Yes,No
+DEMO00640,Male,0,48,106.03,Two year,DSL,Bank transfer,Yes,Yes
+DEMO00641,Female,0,66,52.04,Month-to-month,DSL,Electronic check,No,No
+DEMO00642,Male,1,62,56.08,Month-to-month,Fiber optic,Bank transfer,No,Yes
+DEMO00643,Female,1,35,25.53,Month-to-month,DSL,Mailed check,No,Yes
+DEMO00644,Female,1,56,55.74,Month-to-month,DSL,Credit card,No,Yes
+DEMO00645,Female,1,23,46.48,One year,Fiber optic,Credit card,Yes,Yes
+DEMO00646,Male,1,33,81.05,Month-to-month,Fiber optic,Credit card,No,Yes
+DEMO00647,Female,0,39,40.54,Month-to-month,Fiber optic,Credit card,No,Yes
+DEMO00648,Female,1,70,108.84,One year,DSL,Mailed check,No,No
+DEMO00649,Female,1,61,112.97,One year,No,Bank transfer,No,Yes
+DEMO00650,Female,0,35,29.98,One year,DSL,Electronic check,Yes,No
+DEMO00651,Female,0,47,30.74,One year,DSL,Bank transfer,No,No
+DEMO00652,Male,0,14,31.53,One year,DSL,Electronic check,No,No
+DEMO00653,Male,0,58,81.96,One year,DSL,Bank transfer,Yes,No
+DEMO00654,Male,1,40,32.2,One year,DSL,Credit card,No,No
+DEMO00655,Male,1,38,105.24,Month-to-month,DSL,Bank transfer,No,Yes
+DEMO00656,Male,0,55,95.43,One year,DSL,Credit card,Yes,No
+DEMO00657,Female,1,46,101.98,Month-to-month,Fiber optic,Electronic check,No,No
+DEMO00658,Male,1,5,72.61,Month-to-month,No,Credit card,Yes,No
+DEMO00659,Female,0,21,119.67,Month-to-month,DSL,Bank transfer,Yes,Yes
+DEMO00660,Male,1,12,24.42,Two year,DSL,Bank transfer,No,No
+DEMO00661,Female,1,53,60.13,One year,No,Credit card,Yes,No
+DEMO00662,Male,1,2,52.39,Month-to-month,No,Bank transfer,Yes,Yes
+DEMO00663,Female,1,14,114.86,One year,Fiber optic,Mailed check,No,No
+DEMO00664,Female,0,43,77.69,Month-to-month,DSL,Bank transfer,Yes,Yes
+DEMO00665,Female,1,50,100.62,One year,Fiber optic,Bank transfer,No,No
+DEMO00666,Male,0,36,37.03,Two year,DSL,Credit card,No,No
+DEMO00667,Female,1,62,117.86,One year,DSL,Mailed check,Yes,No
+DEMO00668,Female,1,67,69.86,One year,Fiber optic,Bank transfer,No,Yes
+DEMO00669,Female,0,9,69.37,Month-to-month,Fiber optic,Bank transfer,Yes,No
+DEMO00670,Male,0,69,117.09,Month-to-month,Fiber optic,Electronic check,No,Yes
+DEMO00671,Male,0,44,58.07,Two year,Fiber optic,Electronic check,Yes,No
+DEMO00672,Male,0,46,59.75,One year,DSL,Electronic check,No,No
+DEMO00673,Male,1,6,78.48,Month-to-month,DSL,Bank transfer,Yes,Yes
+DEMO00674,Female,0,45,32.81,Month-to-month,Fiber optic,Mailed check,No,No
+DEMO00675,Male,0,52,52.11,Month-to-month,No,Credit card,Yes,Yes
+DEMO00676,Female,0,42,39.32,Month-to-month,DSL,Bank transfer,Yes,Yes
+DEMO00677,Female,1,6,30.33,Month-to-month,Fiber optic,Electronic check,No,No
+DEMO00678,Female,0,38,106.61,Month-to-month,DSL,Electronic check,No,Yes
+DEMO00679,Female,0,68,78.93,Two year,DSL,Mailed check,No,No
+DEMO00680,Female,0,52,55.87,Month-to-month,Fiber optic,Credit card,Yes,No
+DEMO00681,Male,0,10,60.87,Month-to-month,DSL,Electronic check,Yes,No
+DEMO00682,Male,0,70,63.15,Month-to-month,Fiber optic,Electronic check,No,Yes
+DEMO00683,Female,0,69,83.31,Month-to-month,Fiber optic,Electronic check,No,No
+DEMO00684,Female,0,12,112.68,Two year,DSL,Mailed check,No,Yes
+DEMO00685,Male,0,58,113.28,Month-to-month,DSL,Credit card,No,Yes
+DEMO00686,Female,1,29,59.15,One year,DSL,Bank transfer,No,No
+DEMO00687,Male,0,43,52.93,Two year,No,Mailed check,Yes,No
+DEMO00688,Female,1,32,65.1,Month-to-month,Fiber optic,Electronic check,No,Yes
+DEMO00689,Male,1,57,76.79,One year,Fiber optic,Mailed check,No,No
+DEMO00690,Male,1,72,66.18,Two year,DSL,Bank transfer,Yes,No
+DEMO00691,Female,1,58,85.88,Month-to-month,Fiber optic,Mailed check,No,Yes
+DEMO00692,Female,1,67,75.44,Month-to-month,DSL,Bank transfer,Yes,No
+DEMO00693,Male,0,69,52.07,Two year,Fiber optic,Credit card,Yes,No
+DEMO00694,Female,1,6,54.57,Two year,Fiber optic,Electronic check,No,No
+DEMO00695,Female,0,18,57.86,Month-to-month,Fiber optic,Mailed check,Yes,Yes
+DEMO00696,Female,0,52,29.46,One year,DSL,Electronic check,No,Yes
+DEMO00697,Female,1,43,36.61,Month-to-month,DSL,Bank transfer,Yes,Yes
+DEMO00698,Male,1,3,92.31,Two year,DSL,Mailed check,Yes,No
+DEMO00699,Female,0,6,58.91,Month-to-month,Fiber optic,Mailed check,Yes,Yes
+DEMO00700,Female,1,37,41.45,Month-to-month,No,Electronic check,Yes,Yes
+DEMO00701,Male,1,44,76.27,One year,DSL,Electronic check,No,No
+DEMO00702,Male,0,12,95.55,Two year,Fiber optic,Mailed check,Yes,No
+DEMO00703,Male,1,12,45.74,Two year,Fiber optic,Bank transfer,No,Yes
+DEMO00704,Male,1,9,102.68,Month-to-month,DSL,Electronic check,No,Yes
+DEMO00705,Female,1,41,112.75,Month-to-month,DSL,Electronic check,No,Yes
+DEMO00706,Male,1,0,79.74,Two year,DSL,Mailed check,Yes,Yes
+DEMO00707,Female,1,41,86.89,Two year,Fiber optic,Bank transfer,No,No
+DEMO00708,Male,0,34,25.26,Month-to-month,Fiber optic,Mailed check,No,Yes
+DEMO00709,Male,1,34,114.55,One year,Fiber optic,Mailed check,No,Yes
+DEMO00710,Male,0,49,59.25,Month-to-month,No,Electronic check,Yes,Yes
+DEMO00711,Male,1,38,112.39,Month-to-month,Fiber optic,Bank transfer,No,No
+DEMO00712,Female,0,53,77.9,Month-to-month,No,Credit card,No,Yes
+DEMO00713,Female,1,55,20.46,Month-to-month,Fiber optic,Credit card,Yes,No
+DEMO00714,Male,1,67,23.85,Month-to-month,No,Bank transfer,Yes,No
+DEMO00715,Female,0,58,88.04,Two year,Fiber optic,Bank transfer,No,No
+DEMO00716,Male,1,37,76.27,Month-to-month,Fiber optic,Mailed check,Yes,No
+DEMO00717,Male,0,35,22.65,Month-to-month,Fiber optic,Electronic check,Yes,No
+DEMO00718,Female,0,17,94.35,Month-to-month,No,Mailed check,Yes,No
+DEMO00719,Male,0,43,105.21,Month-to-month,Fiber optic,Bank transfer,No,Yes
+DEMO00720,Male,1,10,69.64,Month-to-month,Fiber optic,Bank transfer,No,Yes
+DEMO00721,Male,0,67,66.58,One year,Fiber optic,Credit card,Yes,No
+DEMO00722,Female,1,61,20.55,Month-to-month,No,Credit card,No,Yes
+DEMO00723,Female,1,8,98.66,One year,Fiber optic,Electronic check,No,Yes
+DEMO00724,Female,0,57,53.07,Two year,Fiber optic,Electronic check,Yes,No
+DEMO00725,Female,0,8,107.88,Month-to-month,Fiber optic,Mailed check,No,Yes
+DEMO00726,Female,0,52,57.31,Two year,No,Credit card,Yes,Yes
+DEMO00727,Female,0,6,76.51,Two year,DSL,Credit card,Yes,No
+DEMO00728,Female,1,35,47.03,Two year,Fiber optic,Electronic check,No,No
+DEMO00729,Female,0,48,36.06,One year,Fiber optic,Electronic check,No,No
+DEMO00730,Male,0,53,97.49,One year,No,Bank transfer,Yes,No
+DEMO00731,Male,1,30,69.66,One year,No,Bank transfer,No,No
+DEMO00732,Male,1,67,73.65,One year,Fiber optic,Credit card,No,No
+DEMO00733,Female,1,56,116.54,Month-to-month,Fiber optic,Credit card,Yes,No
+DEMO00734,Male,1,15,116.36,Two year,DSL,Electronic check,No,Yes
+DEMO00735,Male,1,48,105.56,One year,No,Electronic check,No,No
+DEMO00736,Female,1,53,38.76,One year,DSL,Bank transfer,Yes,Yes
+DEMO00737,Male,0,24,79.43,Month-to-month,Fiber optic,Bank transfer,No,Yes
+DEMO00738,Female,0,53,107.81,Month-to-month,Fiber optic,Credit card,No,No
+DEMO00739,Male,0,65,57.45,Month-to-month,Fiber optic,Bank transfer,Yes,Yes
+DEMO00740,Female,1,59,30.11,Month-to-month,DSL,Bank transfer,No,Yes
+DEMO00741,Male,1,55,101.1,Month-to-month,DSL,Mailed check,No,Yes
+DEMO00742,Female,1,46,68.18,Month-to-month,No,Electronic check,No,Yes
+DEMO00743,Male,1,19,76.44,Month-to-month,Fiber optic,Credit card,No,Yes
+DEMO00744,Male,0,58,118.21,Month-to-month,DSL,Credit card,No,Yes
+DEMO00745,Female,1,26,80.72,Month-to-month,Fiber optic,Electronic check,Yes,Yes
+DEMO00746,Female,0,38,62.5,Two year,DSL,Bank transfer,No,No
+DEMO00747,Female,1,22,57.0,Month-to-month,No,Mailed check,No,Yes
+DEMO00748,Female,0,22,61.76,Month-to-month,DSL,Mailed check,No,Yes
+DEMO00749,Female,0,11,31.84,Month-to-month,DSL,Credit card,No,Yes
+DEMO00750,Male,1,70,99.48,Month-to-month,DSL,Credit card,Yes,Yes
+DEMO00751,Male,1,10,103.77,Month-to-month,Fiber optic,Electronic check,Yes,Yes
+DEMO00752,Male,1,6,48.44,One year,Fiber optic,Mailed check,No,No
+DEMO00753,Male,1,68,50.38,Two year,Fiber optic,Credit card,Yes,No
+DEMO00754,Male,0,40,107.43,Month-to-month,Fiber optic,Credit card,No,Yes
+DEMO00755,Female,1,31,22.4,One year,DSL,Electronic check,No,Yes
+DEMO00756,Male,1,53,72.05,Month-to-month,DSL,Credit card,Yes,No
+DEMO00757,Female,1,27,66.37,Month-to-month,DSL,Mailed check,Yes,No
+DEMO00758,Male,0,9,89.01,Month-to-month,No,Bank transfer,No,Yes
+DEMO00759,Female,0,53,36.34,Month-to-month,DSL,Electronic check,Yes,Yes
+DEMO00760,Female,1,12,86.83,One year,No,Bank transfer,No,Yes
+DEMO00761,Female,0,40,57.67,One year,DSL,Bank transfer,No,No
+DEMO00762,Male,1,69,81.87,One year,DSL,Bank transfer,Yes,No
+DEMO00763,Male,1,68,24.01,Month-to-month,DSL,Credit card,Yes,No
+DEMO00764,Male,1,26,66.17,One year,DSL,Credit card,No,Yes
+DEMO00765,Female,1,56,72.23,Month-to-month,Fiber optic,Credit card,Yes,No
+DEMO00766,Male,0,44,41.43,Month-to-month,Fiber optic,Bank transfer,No,No
+DEMO00767,Male,0,34,33.96,Month-to-month,DSL,Credit card,Yes,Yes
+DEMO00768,Female,1,10,38.85,One year,Fiber optic,Bank transfer,Yes,No
+DEMO00769,Male,0,27,54.41,Two year,Fiber optic,Bank transfer,No,No
+DEMO00770,Male,0,47,29.68,Month-to-month,No,Bank transfer,Yes,Yes
+DEMO00771,Female,1,72,114.73,One year,No,Credit card,Yes,No
+DEMO00772,Female,1,0,60.5,One year,Fiber optic,Electronic check,No,Yes
+DEMO00773,Female,0,52,100.9,Two year,Fiber optic,Bank transfer,No,No
+DEMO00774,Male,1,61,117.44,Month-to-month,Fiber optic,Mailed check,Yes,Yes
+DEMO00775,Male,0,69,28.07,One year,Fiber optic,Credit card,Yes,No
+DEMO00776,Male,0,30,85.17,One year,Fiber optic,Electronic check,No,Yes
+DEMO00777,Male,1,8,107.14,Two year,DSL,Bank transfer,No,No
+DEMO00778,Female,0,19,83.42,Month-to-month,Fiber optic,Electronic check,No,Yes
+DEMO00779,Female,1,62,62.9,Two year,No,Credit card,No,No
+DEMO00780,Female,0,64,63.11,Month-to-month,DSL,Credit card,No,Yes
+DEMO00781,Female,1,46,23.59,Two year,Fiber optic,Electronic check,No,No
+DEMO00782,Male,1,8,73.46,Month-to-month,No,Credit card,Yes,Yes
+DEMO00783,Male,1,8,119.35,Month-to-month,DSL,Mailed check,No,Yes
+DEMO00784,Male,0,34,115.87,Month-to-month,Fiber optic,Credit card,No,Yes
+DEMO00785,Male,0,42,24.04,Month-to-month,No,Bank transfer,No,Yes
+DEMO00786,Female,1,2,90.58,Month-to-month,No,Electronic check,No,Yes
+DEMO00787,Male,1,50,50.18,Month-to-month,DSL,Electronic check,Yes,No
+DEMO00788,Female,1,39,110.3,Month-to-month,DSL,Mailed check,No,No
+DEMO00789,Male,1,0,24.51,Month-to-month,Fiber optic,Electronic check,No,No
+DEMO00790,Male,0,6,113.59,One year,DSL,Electronic check,No,Yes
+DEMO00791,Male,1,33,103.75,Two year,DSL,Credit card,No,No
+DEMO00792,Male,1,52,31.75,One year,DSL,Credit card,No,No
+DEMO00793,Female,1,60,25.98,Month-to-month,DSL,Mailed check,Yes,No
+DEMO00794,Male,1,31,103.47,Month-to-month,Fiber optic,Electronic check,No,Yes
+DEMO00795,Male,0,21,35.58,Two year,Fiber optic,Electronic check,No,No
+DEMO00796,Male,0,70,73.49,Month-to-month,Fiber optic,Credit card,No,No
+DEMO00797,Female,0,33,111.57,Month-to-month,Fiber optic,Mailed check,No,Yes
+DEMO00798,Female,1,23,76.74,Two year,Fiber optic,Electronic check,No,No
+DEMO00799,Male,0,32,59.72,Two year,DSL,Mailed check,No,Yes
+DEMO00800,Female,0,0,64.5,Month-to-month,DSL,Mailed check,No,Yes
+DEMO00801,Male,0,22,26.31,One year,DSL,Bank transfer,Yes,No
+DEMO00802,Female,0,37,116.88,Month-to-month,DSL,Mailed check,No,Yes
+DEMO00803,Male,1,67,51.07,One year,DSL,Credit card,No,No
+DEMO00804,Female,1,53,38.94,Month-to-month,DSL,Bank transfer,No,No
+DEMO00805,Male,0,57,48.6,Month-to-month,DSL,Credit card,No,No
+DEMO00806,Female,1,39,116.44,One year,Fiber optic,Mailed check,Yes,No
+DEMO00807,Male,1,8,29.43,Month-to-month,Fiber optic,Bank transfer,No,No
+DEMO00808,Female,1,28,106.73,One year,No,Mailed check,No,Yes
+DEMO00809,Male,0,72,90.78,Month-to-month,Fiber optic,Bank transfer,No,No
+DEMO00810,Female,1,3,103.0,Two year,Fiber optic,Bank transfer,Yes,Yes
+DEMO00811,Male,0,64,117.59,Two year,DSL,Mailed check,No,No
+DEMO00812,Male,1,49,104.22,Month-to-month,Fiber optic,Credit card,Yes,Yes
+DEMO00813,Male,0,20,114.34,One year,DSL,Credit card,No,Yes
+DEMO00814,Female,1,56,32.69,Month-to-month,Fiber optic,Credit card,No,Yes
+DEMO00815,Female,0,61,99.58,Month-to-month,Fiber optic,Electronic check,Yes,Yes
+DEMO00816,Female,1,3,74.57,Month-to-month,Fiber optic,Bank transfer,No,Yes
+DEMO00817,Female,1,7,74.35,Two year,DSL,Electronic check,No,Yes
+DEMO00818,Male,0,48,109.89,Two year,Fiber optic,Electronic check,No,Yes
+DEMO00819,Male,1,72,117.18,Two year,Fiber optic,Credit card,Yes,No
+DEMO00820,Female,1,1,90.48,Two year,Fiber optic,Electronic check,No,No
+DEMO00821,Male,0,48,68.29,Two year,Fiber optic,Credit card,Yes,No
+DEMO00822,Female,0,9,65.64,Month-to-month,Fiber optic,Mailed check,No,Yes
+DEMO00823,Male,1,47,58.63,Two year,DSL,Mailed check,No,Yes
+DEMO00824,Female,1,45,56.16,One year,Fiber optic,Electronic check,Yes,No
+DEMO00825,Male,1,6,59.15,Month-to-month,Fiber optic,Bank transfer,No,Yes
+DEMO00826,Female,1,49,28.98,One year,DSL,Bank transfer,No,Yes
+DEMO00827,Female,1,65,27.74,Month-to-month,DSL,Mailed check,No,No
+DEMO00828,Female,0,63,97.99,Month-to-month,No,Credit card,Yes,No
+DEMO00829,Female,0,2,64.61,Month-to-month,Fiber optic,Mailed check,Yes,No
+DEMO00830,Male,0,17,113.07,Month-to-month,Fiber optic,Bank transfer,No,Yes
+DEMO00831,Male,0,17,81.22,Month-to-month,Fiber optic,Mailed check,Yes,No
+DEMO00832,Female,1,33,23.52,Two year,Fiber optic,Bank transfer,No,No
+DEMO00833,Female,1,10,35.75,One year,Fiber optic,Electronic check,Yes,No
+DEMO00834,Male,0,62,40.58,Month-to-month,DSL,Mailed check,Yes,Yes
+DEMO00835,Male,1,56,117.57,Month-to-month,Fiber optic,Bank transfer,No,Yes
+DEMO00836,Female,0,59,41.87,Month-to-month,Fiber optic,Bank transfer,Yes,Yes
+DEMO00837,Male,0,14,71.58,Month-to-month,DSL,Mailed check,No,No
+DEMO00838,Male,1,1,113.62,Two year,Fiber optic,Bank transfer,Yes,No
+DEMO00839,Male,1,66,117.72,Month-to-month,DSL,Bank transfer,No,No
+DEMO00840,Male,1,21,43.64,One year,Fiber optic,Mailed check,No,No
+DEMO00841,Female,0,47,24.91,One year,Fiber optic,Electronic check,No,No
+DEMO00842,Female,1,66,35.36,One year,Fiber optic,Bank transfer,No,No
+DEMO00843,Male,1,2,26.33,Two year,Fiber optic,Credit card,No,Yes
+DEMO00844,Female,0,0,39.51,Month-to-month,No,Credit card,No,Yes
+DEMO00845,Female,0,0,76.86,Two year,Fiber optic,Bank transfer,Yes,Yes
+DEMO00846,Male,0,11,111.24,One year,Fiber optic,Credit card,No,Yes
+DEMO00847,Female,1,3,73.72,One year,Fiber optic,Credit card,Yes,Yes
+DEMO00848,Male,0,59,82.6,One year,DSL,Bank transfer,No,Yes
+DEMO00849,Female,0,44,40.19,Two year,DSL,Electronic check,Yes,No
+DEMO00850,Female,0,71,100.06,Two year,Fiber optic,Bank transfer,No,No
+DEMO00851,Female,0,58,81.78,Month-to-month,DSL,Bank transfer,No,Yes
+DEMO00852,Female,1,70,106.41,Two year,Fiber optic,Mailed check,No,No
+DEMO00853,Male,1,17,114.88,One year,Fiber optic,Credit card,No,Yes
+DEMO00854,Male,0,21,54.79,Month-to-month,Fiber optic,Credit card,Yes,Yes
+DEMO00855,Male,0,62,29.06,Two year,DSL,Mailed check,Yes,No
+DEMO00856,Male,0,17,42.59,Month-to-month,Fiber optic,Mailed check,No,Yes
+DEMO00857,Female,1,4,63.78,One year,Fiber optic,Electronic check,No,Yes
+DEMO00858,Female,0,48,114.57,Month-to-month,Fiber optic,Electronic check,Yes,Yes
+DEMO00859,Male,1,58,57.83,Month-to-month,DSL,Mailed check,No,Yes
+DEMO00860,Female,0,70,97.08,Two year,Fiber optic,Mailed check,No,Yes
+DEMO00861,Male,0,67,74.05,Month-to-month,DSL,Mailed check,Yes,No
+DEMO00862,Male,1,8,38.28,Month-to-month,Fiber optic,Electronic check,No,Yes
+DEMO00863,Male,0,56,52.07,Month-to-month,DSL,Mailed check,Yes,Yes
+DEMO00864,Male,1,61,85.32,Month-to-month,No,Bank transfer,Yes,Yes
+DEMO00865,Male,1,50,87.29,Two year,DSL,Mailed check,No,No
+DEMO00866,Male,0,59,63.48,Two year,Fiber optic,Bank transfer,Yes,No
+DEMO00867,Male,1,61,42.86,Month-to-month,DSL,Mailed check,No,Yes
+DEMO00868,Female,1,32,92.19,One year,Fiber optic,Bank transfer,No,No
+DEMO00869,Female,1,2,36.89,Month-to-month,Fiber optic,Bank transfer,No,Yes
+DEMO00870,Male,0,33,113.67,One year,Fiber optic,Credit card,No,No
+DEMO00871,Female,0,14,38.79,Month-to-month,DSL,Electronic check,No,Yes
+DEMO00872,Male,1,8,30.73,Month-to-month,DSL,Credit card,No,Yes
+DEMO00873,Female,1,9,69.76,Month-to-month,DSL,Mailed check,No,Yes
+DEMO00874,Male,0,50,71.95,One year,No,Electronic check,No,Yes
+DEMO00875,Male,1,36,70.82,Month-to-month,Fiber optic,Bank transfer,No,Yes
+DEMO00876,Male,1,39,63.67,Month-to-month,DSL,Electronic check,Yes,Yes
+DEMO00877,Male,1,54,119.48,Two year,No,Electronic check,No,No
+DEMO00878,Female,1,40,68.63,One year,DSL,Credit card,No,No
+DEMO00879,Female,0,45,67.79,Month-to-month,Fiber optic,Electronic check,No,Yes
+DEMO00880,Female,1,6,62.18,Two year,Fiber optic,Bank transfer,No,Yes
+DEMO00881,Female,0,62,26.68,Two year,No,Electronic check,No,No
+DEMO00882,Male,0,32,79.3,Month-to-month,Fiber optic,Electronic check,Yes,Yes
+DEMO00883,Male,1,11,42.8,One year,Fiber optic,Electronic check,No,No
+DEMO00884,Female,0,59,83.76,Month-to-month,No,Electronic check,No,No
+DEMO00885,Female,1,53,25.08,One year,DSL,Mailed check,Yes,No
+DEMO00886,Male,0,3,118.14,Month-to-month,No,Mailed check,Yes,Yes
+DEMO00887,Male,0,14,66.9,One year,Fiber optic,Electronic check,Yes,Yes
+DEMO00888,Male,0,1,109.68,Month-to-month,No,Mailed check,No,Yes
+DEMO00889,Male,1,19,67.56,Month-to-month,DSL,Mailed check,No,Yes
+DEMO00890,Female,0,7,26.03,Two year,DSL,Bank transfer,No,No
+DEMO00891,Female,0,51,102.22,Month-to-month,Fiber optic,Credit card,Yes,Yes
+DEMO00892,Female,0,38,84.82,Two year,Fiber optic,Bank transfer,No,Yes
+DEMO00893,Female,0,71,98.18,Two year,Fiber optic,Credit card,No,Yes
+DEMO00894,Female,1,54,62.82,Two year,No,Electronic check,No,Yes
+DEMO00895,Female,0,44,83.79,Month-to-month,Fiber optic,Electronic check,Yes,Yes
+DEMO00896,Male,0,37,105.62,Two year,DSL,Credit card,Yes,No
+DEMO00897,Female,0,3,83.11,Month-to-month,Fiber optic,Mailed check,No,Yes
+DEMO00898,Male,0,5,54.77,Month-to-month,DSL,Credit card,No,Yes
+DEMO00899,Male,0,44,86.25,Two year,DSL,Mailed check,Yes,No
+DEMO00900,Male,1,0,87.19,One year,DSL,Electronic check,No,Yes
+DEMO00901,Male,0,3,116.06,Month-to-month,Fiber optic,Credit card,Yes,Yes
+DEMO00902,Male,0,15,57.09,Month-to-month,Fiber optic,Bank transfer,Yes,No
+DEMO00903,Female,0,64,62.51,Two year,Fiber optic,Credit card,No,No
+DEMO00904,Female,1,33,101.21,One year,Fiber optic,Mailed check,No,No
+DEMO00905,Male,1,51,70.58,Month-to-month,Fiber optic,Electronic check,No,No
+DEMO00906,Male,1,30,93.66,Two year,Fiber optic,Bank transfer,No,No
+DEMO00907,Female,1,12,65.97,Month-to-month,No,Electronic check,No,No
+DEMO00908,Female,0,27,41.55,Month-to-month,Fiber optic,Bank transfer,Yes,No
+DEMO00909,Female,1,6,94.52,One year,Fiber optic,Mailed check,No,Yes
+DEMO00910,Female,1,56,33.12,Two year,Fiber optic,Credit card,No,No
+DEMO00911,Male,0,13,39.86,Month-to-month,Fiber optic,Credit card,No,Yes
+DEMO00912,Female,1,27,82.68,Month-to-month,No,Mailed check,No,No
+DEMO00913,Male,1,71,94.73,Month-to-month,Fiber optic,Credit card,No,No
+DEMO00914,Male,1,43,109.47,Two year,Fiber optic,Electronic check,Yes,No
+DEMO00915,Male,0,33,47.26,Month-to-month,DSL,Electronic check,Yes,No
+DEMO00916,Female,1,39,31.07,Month-to-month,Fiber optic,Credit card,No,Yes
+DEMO00917,Female,1,57,115.6,Two year,Fiber optic,Bank transfer,No,No
+DEMO00918,Female,0,18,35.44,Month-to-month,Fiber optic,Mailed check,Yes,Yes
+DEMO00919,Male,1,46,39.77,One year,Fiber optic,Electronic check,Yes,No
+DEMO00920,Male,1,63,49.13,Month-to-month,DSL,Mailed check,No,No
+DEMO00921,Female,0,41,72.94,Two year,No,Bank transfer,Yes,No
+DEMO00922,Female,0,32,108.28,Month-to-month,DSL,Credit card,Yes,Yes
+DEMO00923,Male,0,10,96.05,Month-to-month,No,Credit card,No,Yes
+DEMO00924,Male,1,18,90.82,Month-to-month,DSL,Mailed check,No,Yes
+DEMO00925,Male,1,69,37.52,One year,Fiber optic,Mailed check,No,Yes
+DEMO00926,Male,0,39,55.77,One year,Fiber optic,Electronic check,No,Yes
+DEMO00927,Male,1,21,67.84,Month-to-month,Fiber optic,Electronic check,Yes,No
+DEMO00928,Female,1,30,34.74,Month-to-month,DSL,Mailed check,No,Yes
+DEMO00929,Female,1,42,47.34,Two year,No,Bank transfer,Yes,No
+DEMO00930,Male,1,39,50.83,Month-to-month,Fiber optic,Electronic check,Yes,Yes
+DEMO00931,Female,1,51,32.73,Month-to-month,Fiber optic,Mailed check,No,No
+DEMO00932,Male,1,18,75.02,One year,Fiber optic,Bank transfer,No,No
+DEMO00933,Male,1,47,90.5,Month-to-month,DSL,Credit card,No,Yes
+DEMO00934,Female,1,32,26.99,Month-to-month,Fiber optic,Credit card,Yes,No
+DEMO00935,Female,0,68,68.11,Month-to-month,DSL,Mailed check,No,No
+DEMO00936,Female,1,11,98.22,Month-to-month,DSL,Mailed check,No,No
+DEMO00937,Male,1,10,94.8,Month-to-month,Fiber optic,Credit card,No,Yes
+DEMO00938,Male,1,33,101.51,One year,Fiber optic,Bank transfer,No,Yes
+DEMO00939,Male,0,37,64.82,One year,DSL,Mailed check,No,Yes
+DEMO00940,Male,1,50,102.06,Month-to-month,DSL,Bank transfer,No,Yes
+DEMO00941,Male,0,29,44.08,Two year,DSL,Electronic check,No,No
+DEMO00942,Female,0,66,56.08,Month-to-month,DSL,Mailed check,No,Yes
+DEMO00943,Female,0,34,37.64,One year,Fiber optic,Mailed check,No,No
+DEMO00944,Male,0,9,66.75,Month-to-month,DSL,Credit card,No,Yes
+DEMO00945,Male,1,8,59.21,One year,No,Electronic check,Yes,No
+DEMO00946,Male,1,71,44.09,Month-to-month,DSL,Credit card,Yes,No
+DEMO00947,Female,1,9,95.18,Month-to-month,DSL,Mailed check,No,Yes
+DEMO00948,Female,1,69,51.38,Month-to-month,No,Electronic check,No,No
+DEMO00949,Female,0,20,47.28,Month-to-month,DSL,Bank transfer,No,No
+DEMO00950,Female,1,6,33.09,Month-to-month,Fiber optic,Bank transfer,Yes,Yes
+DEMO00951,Male,0,22,63.88,One year,No,Electronic check,No,No
+DEMO00952,Female,1,44,50.3,Two year,No,Electronic check,No,Yes
+DEMO00953,Female,0,31,56.93,Month-to-month,Fiber optic,Electronic check,No,Yes
+DEMO00954,Male,1,57,43.6,Two year,DSL,Mailed check,Yes,No
+DEMO00955,Male,1,44,96.32,One year,Fiber optic,Electronic check,No,No
+DEMO00956,Female,1,29,113.0,Two year,No,Bank transfer,Yes,No
+DEMO00957,Male,1,46,69.79,One year,No,Electronic check,No,No
+DEMO00958,Male,1,70,84.3,One year,DSL,Credit card,Yes,No
+DEMO00959,Male,0,30,106.72,Month-to-month,Fiber optic,Credit card,Yes,No
+DEMO00960,Female,1,11,119.88,One year,DSL,Bank transfer,Yes,Yes
+DEMO00961,Male,0,29,81.35,Two year,DSL,Credit card,No,No
+DEMO00962,Male,0,61,108.98,Month-to-month,Fiber optic,Credit card,No,Yes
+DEMO00963,Male,1,15,110.86,Month-to-month,DSL,Electronic check,No,Yes
+DEMO00964,Male,0,69,99.15,Month-to-month,DSL,Mailed check,No,Yes
+DEMO00965,Female,0,42,66.09,Two year,DSL,Credit card,No,No
+DEMO00966,Male,0,43,28.12,Month-to-month,Fiber optic,Mailed check,No,Yes
+DEMO00967,Male,1,23,21.58,One year,DSL,Bank transfer,No,Yes
+DEMO00968,Male,1,67,67.72,Two year,Fiber optic,Credit card,No,No
+DEMO00969,Female,0,2,69.43,Two year,DSL,Credit card,No,No
+DEMO00970,Male,1,21,60.74,Month-to-month,No,Mailed check,No,No
+DEMO00971,Male,0,30,76.82,One year,DSL,Mailed check,No,Yes
+DEMO00972,Male,0,34,75.22,Two year,Fiber optic,Electronic check,Yes,No
+DEMO00973,Female,0,34,103.66,Month-to-month,DSL,Mailed check,No,No
+DEMO00974,Female,0,10,30.87,One year,DSL,Mailed check,Yes,No
+DEMO00975,Male,1,16,42.52,Month-to-month,DSL,Mailed check,Yes,Yes
+DEMO00976,Male,0,6,99.3,One year,DSL,Mailed check,No,No
+DEMO00977,Female,0,41,104.78,Month-to-month,DSL,Credit card,No,Yes
+DEMO00978,Female,1,25,119.48,Month-to-month,Fiber optic,Credit card,No,No
+DEMO00979,Female,0,41,107.29,Month-to-month,Fiber optic,Bank transfer,Yes,No
+DEMO00980,Female,1,43,108.99,Month-to-month,DSL,Electronic check,No,No
+DEMO00981,Female,1,51,51.43,Month-to-month,Fiber optic,Mailed check,No,No
+DEMO00982,Female,1,39,60.17,One year,Fiber optic,Bank transfer,No,Yes
+DEMO00983,Female,1,47,46.81,Month-to-month,DSL,Electronic check,No,No
+DEMO00984,Male,0,42,80.63,Month-to-month,Fiber optic,Mailed check,Yes,Yes
+DEMO00985,Female,0,47,113.88,One year,DSL,Bank transfer,No,No
+DEMO00986,Male,1,45,54.46,One year,DSL,Credit card,No,No
+DEMO00987,Female,0,23,75.7,Month-to-month,Fiber optic,Credit card,No,Yes
+DEMO00988,Female,0,17,49.63,Two year,No,Mailed check,No,Yes
+DEMO00989,Female,1,57,36.98,Month-to-month,No,Mailed check,No,Yes
+DEMO00990,Female,1,25,39.52,Two year,No,Mailed check,No,Yes
+DEMO00991,Male,0,40,25.79,Month-to-month,Fiber optic,Bank transfer,No,Yes
+DEMO00992,Female,1,14,114.93,One year,DSL,Mailed check,Yes,No
+DEMO00993,Female,1,31,60.29,Two year,DSL,Mailed check,Yes,No
+DEMO00994,Male,0,38,103.41,Two year,DSL,Electronic check,No,No
+DEMO00995,Male,0,45,88.13,One year,DSL,Mailed check,No,No
+DEMO00996,Female,1,38,39.19,One year,DSL,Electronic check,No,No
+DEMO00997,Female,0,26,37.55,Month-to-month,Fiber optic,Bank transfer,No,Yes
+DEMO00998,Female,0,70,101.2,One year,DSL,Credit card,No,No
+DEMO00999,Male,0,37,46.47,One year,DSL,Credit card,No,No
+DEMO01000,Male,1,59,111.33,Two year,Fiber optic,Mailed check,No,No
+DEMO01001,Female,1,53,34.01,Month-to-month,Fiber optic,Credit card,No,No
+DEMO01002,Female,0,40,87.77,Month-to-month,No,Credit card,No,Yes
+DEMO01003,Male,0,64,101.45,One year,DSL,Mailed check,No,No
+DEMO01004,Male,1,9,43.53,Month-to-month,Fiber optic,Credit card,No,No
+DEMO01005,Male,0,67,47.62,Month-to-month,DSL,Mailed check,No,Yes
+DEMO01006,Male,1,62,116.45,Month-to-month,Fiber optic,Credit card,No,No
+DEMO01007,Male,0,36,46.46,One year,DSL,Mailed check,No,Yes
+DEMO01008,Female,1,53,63.0,Month-to-month,DSL,Mailed check,Yes,Yes
+DEMO01009,Female,1,37,63.25,Month-to-month,Fiber optic,Electronic check,No,Yes
+DEMO01010,Male,1,19,45.3,Month-to-month,DSL,Credit card,No,Yes
+DEMO01011,Male,0,58,97.58,Two year,DSL,Mailed check,Yes,No
+DEMO01012,Female,0,17,97.18,One year,No,Credit card,No,Yes
+DEMO01013,Female,1,22,57.83,Month-to-month,DSL,Electronic check,No,No
+DEMO01014,Male,0,37,103.51,Month-to-month,Fiber optic,Bank transfer,No,Yes
+DEMO01015,Female,1,61,41.31,One year,Fiber optic,Mailed check,No,No
+DEMO01016,Male,1,28,20.43,Month-to-month,DSL,Mailed check,Yes,Yes
+DEMO01017,Female,0,36,77.12,One year,Fiber optic,Electronic check,Yes,Yes
+DEMO01018,Female,0,3,119.41,Month-to-month,DSL,Electronic check,No,Yes
+DEMO01019,Male,1,8,23.86,Two year,Fiber optic,Mailed check,No,No
+DEMO01020,Female,1,4,40.8,Month-to-month,DSL,Mailed check,No,No
+DEMO01021,Female,1,5,71.89,One year,DSL,Credit card,No,No
+DEMO01022,Female,0,63,100.99,Month-to-month,DSL,Mailed check,No,Yes
+DEMO01023,Male,0,61,28.9,Two year,No,Electronic check,Yes,No
+DEMO01024,Male,0,59,59.52,Two year,Fiber optic,Mailed check,No,Yes
+DEMO01025,Female,0,4,94.71,One year,No,Bank transfer,Yes,Yes
+DEMO01026,Female,0,5,57.15,Month-to-month,Fiber optic,Mailed check,No,Yes
+DEMO01027,Female,0,20,38.88,Month-to-month,Fiber optic,Credit card,Yes,Yes
+DEMO01028,Female,1,41,39.55,Two year,Fiber optic,Mailed check,No,No
+DEMO01029,Female,0,24,61.0,One year,No,Bank transfer,No,No
+DEMO01030,Male,1,35,67.94,Month-to-month,Fiber optic,Electronic check,No,Yes
+DEMO01031,Female,1,12,106.18,Month-to-month,Fiber optic,Electronic check,Yes,Yes
+DEMO01032,Female,0,53,84.23,Month-to-month,Fiber optic,Credit card,Yes,Yes
+DEMO01033,Male,1,22,89.04,Two year,Fiber optic,Mailed check,No,Yes
+DEMO01034,Female,0,4,118.3,One year,DSL,Mailed check,No,Yes
+DEMO01035,Male,1,54,61.18,One year,Fiber optic,Bank transfer,Yes,No
+DEMO01036,Male,1,65,60.34,One year,DSL,Electronic check,No,Yes
+DEMO01037,Male,0,1,112.33,Month-to-month,Fiber optic,Bank transfer,No,Yes
+DEMO01038,Female,1,31,44.59,Month-to-month,Fiber optic,Mailed check,No,No
+DEMO01039,Female,0,60,92.98,Month-to-month,Fiber optic,Electronic check,Yes,No
+DEMO01040,Female,1,51,95.46,One year,Fiber optic,Mailed check,No,No
+DEMO01041,Female,0,62,29.78,Month-to-month,Fiber optic,Mailed check,Yes,Yes
+DEMO01042,Male,0,30,66.82,Month-to-month,DSL,Electronic check,Yes,Yes
+DEMO01043,Male,1,27,40.06,Month-to-month,No,Bank transfer,No,Yes
+DEMO01044,Female,1,51,38.54,Month-to-month,Fiber optic,Bank transfer,No,No
+DEMO01045,Female,0,11,66.38,One year,DSL,Mailed check,No,No
+DEMO01046,Male,1,17,48.94,Month-to-month,DSL,Credit card,No,Yes
+DEMO01047,Female,1,43,99.61,Month-to-month,DSL,Bank transfer,Yes,Yes
+DEMO01048,Male,0,48,110.76,One year,Fiber optic,Credit card,Yes,No
+DEMO01049,Male,1,8,100.27,Month-to-month,Fiber optic,Electronic check,No,Yes
+DEMO01050,Male,1,37,46.6,Month-to-month,No,Credit card,No,No
+DEMO01051,Female,0,26,47.41,Month-to-month,Fiber optic,Mailed check,No,Yes
+DEMO01052,Male,1,36,45.47,Two year,Fiber optic,Bank transfer,Yes,No
+DEMO01053,Female,1,69,33.5,Month-to-month,Fiber optic,Credit card,Yes,Yes
+DEMO01054,Female,0,5,114.38,One year,Fiber optic,Mailed check,Yes,Yes
+DEMO01055,Female,1,72,60.2,Two year,Fiber optic,Mailed check,No,No
+DEMO01056,Male,1,32,42.47,One year,DSL,Electronic check,No,No
+DEMO01057,Male,1,56,104.67,Month-to-month,No,Bank transfer,No,Yes
+DEMO01058,Female,1,30,59.92,One year,Fiber optic,Credit card,No,No
+DEMO01059,Female,0,22,23.51,Month-to-month,Fiber optic,Mailed check,Yes,Yes
+DEMO01060,Male,0,56,36.19,Month-to-month,No,Electronic check,No,Yes
+DEMO01061,Male,0,50,83.93,Month-to-month,Fiber optic,Mailed check,Yes,Yes
+DEMO01062,Male,0,10,98.29,Month-to-month,DSL,Mailed check,No,Yes
+DEMO01063,Female,1,51,41.09,Month-to-month,Fiber optic,Credit card,No,Yes
+DEMO01064,Female,1,54,111.74,Month-to-month,DSL,Electronic check,No,Yes
+DEMO01065,Female,0,28,105.1,Month-to-month,Fiber optic,Mailed check,Yes,No
+DEMO01066,Male,1,67,104.84,Month-to-month,DSL,Bank transfer,No,No
+DEMO01067,Female,1,46,42.77,One year,Fiber optic,Electronic check,No,No
+DEMO01068,Female,0,24,25.05,Two year,No,Credit card,Yes,No
+DEMO01069,Male,0,0,106.74,Month-to-month,DSL,Credit card,Yes,Yes
+DEMO01070,Male,0,49,50.58,One year,Fiber optic,Mailed check,No,No
+DEMO01071,Female,1,15,81.89,Month-to-month,Fiber optic,Bank transfer,Yes,Yes
+DEMO01072,Male,0,55,96.0,Month-to-month,Fiber optic,Credit card,Yes,Yes
+DEMO01073,Male,1,38,32.83,Month-to-month,DSL,Bank transfer,Yes,No
+DEMO01074,Female,0,34,98.08,Month-to-month,DSL,Electronic check,Yes,No
+DEMO01075,Female,0,11,113.85,Month-to-month,Fiber optic,Electronic check,No,Yes
+DEMO01076,Female,0,51,92.84,Month-to-month,Fiber optic,Mailed check,No,Yes
+DEMO01077,Female,0,12,64.12,Month-to-month,Fiber optic,Electronic check,Yes,No
+DEMO01078,Female,0,30,107.67,Month-to-month,DSL,Mailed check,No,Yes
+DEMO01079,Female,1,61,72.75,Month-to-month,Fiber optic,Bank transfer,Yes,No
+DEMO01080,Male,0,67,94.48,Month-to-month,Fiber optic,Bank transfer,Yes,No
+DEMO01081,Male,0,72,102.05,Month-to-month,DSL,Electronic check,Yes,No
+DEMO01082,Male,0,69,94.94,Month-to-month,Fiber optic,Electronic check,No,No
+DEMO01083,Female,1,40,48.79,Month-to-month,DSL,Electronic check,No,Yes
+DEMO01084,Male,0,14,31.78,Month-to-month,Fiber optic,Mailed check,No,Yes
+DEMO01085,Male,1,61,43.83,Month-to-month,No,Credit card,Yes,No
+DEMO01086,Male,1,58,70.29,Month-to-month,Fiber optic,Mailed check,Yes,No
+DEMO01087,Male,0,72,70.53,Two year,Fiber optic,Mailed check,Yes,No
+DEMO01088,Female,1,47,78.26,Month-to-month,DSL,Bank transfer,No,Yes
+DEMO01089,Male,1,10,59.51,Month-to-month,DSL,Electronic check,Yes,Yes
+DEMO01090,Male,0,36,98.69,Month-to-month,DSL,Electronic check,No,Yes
+DEMO01091,Male,1,32,111.32,Two year,Fiber optic,Electronic check,No,No
+DEMO01092,Female,0,61,44.67,One year,Fiber optic,Bank transfer,No,No
+DEMO01093,Male,1,28,93.65,One year,DSL,Mailed check,No,No
+DEMO01094,Male,1,23,87.8,Two year,DSL,Bank transfer,Yes,No
+DEMO01095,Male,0,5,72.31,Month-to-month,DSL,Bank transfer,No,Yes
+DEMO01096,Female,0,60,38.85,Two year,Fiber optic,Mailed check,Yes,No
+DEMO01097,Female,0,55,99.52,Month-to-month,Fiber optic,Credit card,No,Yes
+DEMO01098,Male,0,3,116.06,One year,Fiber optic,Credit card,No,Yes
+DEMO01099,Male,0,31,92.18,Month-to-month,No,Electronic check,Yes,Yes
+DEMO01100,Female,1,35,111.79,Month-to-month,DSL,Credit card,No,Yes
+DEMO01101,Male,1,34,118.42,Two year,Fiber optic,Electronic check,Yes,No
+DEMO01102,Male,0,67,55.21,Month-to-month,Fiber optic,Electronic check,Yes,No
+DEMO01103,Female,1,10,83.82,Two year,DSL,Bank transfer,No,Yes
+DEMO01104,Female,1,22,67.39,Month-to-month,No,Electronic check,No,Yes
+DEMO01105,Male,1,13,118.66,One year,DSL,Mailed check,No,Yes
+DEMO01106,Male,1,17,29.38,Two year,Fiber optic,Electronic check,No,No
+DEMO01107,Male,0,66,61.24,Month-to-month,Fiber optic,Mailed check,No,Yes
+DEMO01108,Male,1,68,107.55,Two year,No,Credit card,Yes,No
+DEMO01109,Female,1,3,48.41,One year,Fiber optic,Credit card,Yes,Yes
+DEMO01110,Female,1,46,98.78,One year,DSL,Electronic check,No,No
+DEMO01111,Male,1,16,58.28,Month-to-month,Fiber optic,Bank transfer,Yes,No
+DEMO01112,Male,0,14,118.0,Month-to-month,Fiber optic,Mailed check,No,Yes
+DEMO01113,Female,1,21,108.35,One year,Fiber optic,Mailed check,Yes,No
+DEMO01114,Male,1,14,50.13,Month-to-month,Fiber optic,Bank transfer,Yes,No
+DEMO01115,Female,0,35,97.02,Month-to-month,DSL,Credit card,No,No
+DEMO01116,Female,0,72,53.69,Month-to-month,Fiber optic,Mailed check,No,Yes
+DEMO01117,Female,1,42,80.64,Two year,No,Electronic check,No,No
+DEMO01118,Female,0,52,85.85,Month-to-month,DSL,Credit card,No,Yes
+DEMO01119,Male,0,36,102.96,One year,Fiber optic,Credit card,Yes,No
+DEMO01120,Male,1,1,22.45,Two year,No,Mailed check,No,No
+DEMO01121,Female,0,6,42.02,Month-to-month,Fiber optic,Bank transfer,Yes,Yes
+DEMO01122,Male,1,19,91.19,Month-to-month,No,Credit card,No,No
+DEMO01123,Male,1,17,76.35,One year,Fiber optic,Bank transfer,Yes,No
+DEMO01124,Male,0,61,69.56,Month-to-month,No,Mailed check,No,Yes
+DEMO01125,Female,0,61,25.52,One year,DSL,Credit card,Yes,No
+DEMO01126,Male,0,62,54.83,One year,Fiber optic,Credit card,No,Yes
+DEMO01127,Female,0,46,106.51,One year,Fiber optic,Bank transfer,No,No
+DEMO01128,Female,0,40,23.09,Month-to-month,Fiber optic,Electronic check,No,No
+DEMO01129,Male,1,47,59.64,One year,No,Mailed check,Yes,No
+DEMO01130,Female,1,29,114.51,One year,Fiber optic,Bank transfer,No,No
+DEMO01131,Female,1,48,25.09,Month-to-month,Fiber optic,Mailed check,Yes,No
+DEMO01132,Male,1,57,94.97,One year,Fiber optic,Bank transfer,Yes,Yes
+DEMO01133,Male,0,55,45.76,Two year,Fiber optic,Bank transfer,Yes,No
+DEMO01134,Female,0,44,106.66,One year,Fiber optic,Electronic check,Yes,Yes
+DEMO01135,Female,1,4,94.61,Month-to-month,DSL,Bank transfer,No,Yes
+DEMO01136,Female,1,52,108.57,Month-to-month,Fiber optic,Bank transfer,Yes,Yes
+DEMO01137,Male,0,26,41.59,Month-to-month,No,Electronic check,No,Yes
+DEMO01138,Male,0,54,73.13,Month-to-month,Fiber optic,Bank transfer,No,No
+DEMO01139,Male,0,39,97.93,Month-to-month,Fiber optic,Bank transfer,No,Yes
+DEMO01140,Female,0,64,44.57,Two year,Fiber optic,Electronic check,No,No
+DEMO01141,Female,0,24,43.07,Month-to-month,Fiber optic,Bank transfer,No,No
+DEMO01142,Female,0,67,22.72,Two year,DSL,Mailed check,Yes,No
+DEMO01143,Female,1,61,115.85,Month-to-month,Fiber optic,Mailed check,No,Yes
+DEMO01144,Male,0,24,91.0,Month-to-month,Fiber optic,Bank transfer,Yes,No
+DEMO01145,Female,0,35,83.56,Month-to-month,DSL,Electronic check,Yes,No
+DEMO01146,Male,1,38,94.4,Month-to-month,DSL,Electronic check,Yes,Yes
+DEMO01147,Male,0,56,73.16,One year,Fiber optic,Mailed check,No,No
+DEMO01148,Female,0,50,67.61,Two year,Fiber optic,Credit card,No,No
+DEMO01149,Male,1,62,64.95,Two year,Fiber optic,Electronic check,No,No
+DEMO01150,Male,1,27,84.04,Month-to-month,DSL,Credit card,Yes,No
+DEMO01151,Female,1,36,40.15,One year,Fiber optic,Electronic check,No,No
+DEMO01152,Female,0,31,108.81,Month-to-month,Fiber optic,Mailed check,No,No
+DEMO01153,Female,1,66,101.18,Two year,Fiber optic,Mailed check,Yes,No
+DEMO01154,Female,0,22,54.96,Month-to-month,Fiber optic,Mailed check,No,No
+DEMO01155,Male,1,42,77.86,Month-to-month,DSL,Electronic check,No,No
+DEMO01156,Male,0,8,34.1,Month-to-month,No,Credit card,No,No
+DEMO01157,Female,0,62,117.23,Month-to-month,DSL,Mailed check,Yes,No
+DEMO01158,Male,0,28,110.29,Month-to-month,Fiber optic,Credit card,No,Yes
+DEMO01159,Male,0,24,112.19,Two year,DSL,Bank transfer,Yes,No
+DEMO01160,Female,1,42,53.22,One year,Fiber optic,Bank transfer,Yes,No
+DEMO01161,Male,0,36,36.91,Two year,DSL,Mailed check,Yes,No
+DEMO01162,Female,0,61,41.18,Month-to-month,No,Bank transfer,No,Yes
+DEMO01163,Female,1,38,29.0,One year,Fiber optic,Credit card,Yes,No
+DEMO01164,Female,0,37,32.01,Month-to-month,Fiber optic,Credit card,No,No
+DEMO01165,Male,0,7,27.13,Month-to-month,DSL,Credit card,Yes,Yes
+DEMO01166,Male,1,1,118.98,Month-to-month,DSL,Electronic check,No,Yes
+DEMO01167,Female,0,29,27.41,Month-to-month,Fiber optic,Bank transfer,Yes,Yes
+DEMO01168,Female,1,72,33.25,One year,Fiber optic,Mailed check,No,No
+DEMO01169,Female,0,66,102.73,Month-to-month,Fiber optic,Credit card,No,Yes
+DEMO01170,Male,0,45,78.02,Month-to-month,No,Credit card,No,Yes
+DEMO01171,Male,0,46,97.44,One year,Fiber optic,Credit card,Yes,No
+DEMO01172,Female,0,28,83.09,Month-to-month,No,Electronic check,No,No
+DEMO01173,Male,1,12,108.22,Two year,DSL,Mailed check,No,No
+DEMO01174,Male,0,0,83.85,Month-to-month,Fiber optic,Bank transfer,No,Yes
+DEMO01175,Male,1,24,72.21,Two year,Fiber optic,Bank transfer,Yes,Yes
+DEMO01176,Male,1,23,91.27,One year,Fiber optic,Mailed check,No,Yes
+DEMO01177,Male,0,13,64.74,One year,No,Electronic check,Yes,No
+DEMO01178,Male,1,18,54.61,One year,Fiber optic,Electronic check,Yes,No
+DEMO01179,Female,1,1,66.77,Two year,No,Bank transfer,No,Yes
+DEMO01180,Female,0,44,36.97,One year,Fiber optic,Mailed check,No,Yes
+DEMO01181,Male,1,67,99.66,Month-to-month,DSL,Mailed check,No,Yes
+DEMO01182,Female,0,50,46.07,Month-to-month,Fiber optic,Credit card,No,No
+DEMO01183,Male,0,32,35.35,One year,Fiber optic,Electronic check,Yes,No
+DEMO01184,Male,0,30,44.64,Month-to-month,No,Credit card,No,Yes
+DEMO01185,Female,0,22,104.21,Month-to-month,Fiber optic,Mailed check,No,Yes
+DEMO01186,Male,0,10,53.02,Month-to-month,DSL,Credit card,Yes,Yes
+DEMO01187,Female,1,43,88.6,Month-to-month,DSL,Credit card,No,Yes
+DEMO01188,Male,0,41,105.64,Month-to-month,DSL,Bank transfer,No,Yes
+DEMO01189,Male,0,0,27.77,One year,Fiber optic,Mailed check,No,No
+DEMO01190,Female,0,30,96.5,One year,DSL,Electronic check,Yes,No
+DEMO01191,Male,1,20,50.77,Two year,Fiber optic,Electronic check,No,No
+DEMO01192,Female,1,12,41.66,Month-to-month,Fiber optic,Credit card,No,Yes
+DEMO01193,Female,1,51,88.89,Month-to-month,Fiber optic,Electronic check,No,Yes
+DEMO01194,Male,1,38,110.98,One year,DSL,Mailed check,No,No
+DEMO01195,Male,1,46,49.5,Month-to-month,Fiber optic,Mailed check,No,No
+DEMO01196,Female,1,52,76.88,One year,DSL,Bank transfer,No,Yes
+DEMO01197,Female,1,71,48.98,Month-to-month,No,Credit card,No,No
+DEMO01198,Female,1,58,75.43,Two year,DSL,Bank transfer,No,No
+DEMO01199,Female,1,45,82.19,Month-to-month,DSL,Credit card,No,No
